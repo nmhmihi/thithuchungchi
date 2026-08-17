@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thi Thử Trắc Nghiệm Tin Học 乙級</title>
+    <meta name="description" content="Hệ thống thi thử & ôn luyện trắc nghiệm kỹ thuật tin học ứng dụng trình độ B (電腦軟體應用乙級學科測試)" />
+    <script>
+      (function() {
+        try {
+          var origFetch = window.fetch ? window.fetch.bind(window) : null;
+          var customFetch = origFetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return customFetch || (origFetch ? origFetch : window.fetch);
+            },
+            set: function(fn) {
+              customFetch = fn;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // ignore error if not configurable
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

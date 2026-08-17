@@ -1,0 +1,6 @@
+{
+  "name": "Thi Thử Trắc Nghiệm Tin Học 乙級",
+  "description": "Ứng dụng thi thử & ôn luyện trắc nghiệm kỹ thuật tin học ứng dụng trình độ B (電腦軟體應用乙級學科測試) với đầy đủ 4 chủ đề, chấm điểm tự động, đồng hồ đếm ngược và tra cứu đáp án chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

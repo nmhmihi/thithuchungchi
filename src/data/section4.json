@@ -1,0 +1,3604 @@
+[
+  {
+    "id": "sec4_1",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 1,
+    "type": "single",
+    "question": "電腦病毒入侵後在未達觸發條件前，病毒潛伏在程式內會有部分徵兆，下列何種情況比較有可能是電腦病毒活動的徵兆？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "儲存檔案時硬碟產生大量噪音",
+        "textVi": "Ổ cứng phát ra nhiều tiếng ồn khi lưu trữ file"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "螢幕經常上下跳動",
+        "textVi": "Màn hình nhảy lên nhảy xuống thường xuyên"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "程式執行時間逐漸變長",
+        "textVi": "Thời gian thực hiện chương trình dần dần dài hơn"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "硬碟產生刮痕",
+        "textVi": "Vết xước ổ cứng"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 程式執行時間逐漸變長",
+    "questionVi": "Sau khi virus máy tính xâm nhập và trước khi đáp ứng được các điều kiện kích hoạt, sẽ xuất hiện một số triệu chứng của virus ẩn nấp trong chương trình. Tình huống nào sau đây có nhiều khả năng là dấu hiệu của hoạt động của virus máy tính?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 程式執行時間逐漸變長 (Thời gian thực hiện chương trình dần dần dài hơn)"
+  },
+  {
+    "id": "sec4_2",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 2,
+    "type": "single",
+    "question": "資料錯誤檢核方式中，下列哪一項不常用？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "存取權限檢查（Access right verification）",
+        "textVi": "Xác minh quyền truy cập"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "檢查號碼檢查（Check digit）",
+        "textVi": "Kiểm tra chữ số"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "型態檢查（Type check）",
+        "textVi": "Kiểm tra loại"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "範圍檢查（Range check）",
+        "textVi": "Kiểm tra phạm vi"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 存取權限檢查（Access right verification）",
+    "questionVi": "Trong số các phương pháp kiểm tra lỗi dữ liệu, phương pháp nào sau đây không được sử dụng phổ biến?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 存取權限檢查（Access right verification） (Xác minh quyền truy cập)"
+  },
+  {
+    "id": "sec4_3",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 3,
+    "type": "single",
+    "question": "有一程式設計師在某一系統中插了一段程式，只要他的姓名從公司的人事檔案中被刪除則該程式會將公司整個檔案破壞掉，這種電腦犯罪行為屬於",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "資料掉包（Data diddling）",
+        "textVi": "Xoá dữ liệu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "制壓（Superzapping）",
+        "textVi": "Siêu tốc"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "邏輯炸彈（Logic bombs）",
+        "textVi": "Bom logic"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "特洛依木馬（Trojan horse）",
+        "textVi": "ngựa thành Troy"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 邏輯炸彈（Logic bombs）",
+    "questionVi": "Một lập trình viên chèn một chương trình vào hệ thống sẽ hủy toàn bộ hồ sơ của công ty miễn là tên của anh ta bị xóa khỏi hồ sơ nhân sự của công ty. Loại tội phạm máy tính này là",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 邏輯炸彈（Logic bombs） (Bom logic)"
+  },
+  {
+    "id": "sec4_4",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 4,
+    "type": "single",
+    "question": "擅自變更程式以便從大批所選擇的交易中逐個剝削每個帳戶的微小金額，然後再將其全部儲存到另一個帳戶中，這種電腦犯罪行為屬於",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "資料掉包（Data diddling）",
+        "textVi": "Xoá dữ liệu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "制壓（Superzapping）",
+        "textVi": "Siêu tốc"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "邏輯炸彈（Logic bombs）",
+        "textVi": "Bom logic"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "義大利臘腸式詭計（Salami Methods）",
+        "textVi": "Phương pháp Salami"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 義大利臘腸式詭計（Salami Methods）",
+    "questionVi": "Tội phạm máy tính là việc sửa đổi trái phép một chương trình nhằm loại bỏ những khoản tiền nhỏ khỏi mỗi tài khoản khỏi một số lượng lớn các giao dịch đã chọn, sau đó gửi toàn bộ số tiền đó vào một tài khoản khác.",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 義大利臘腸式詭計（Salami Methods） (Phương pháp Salami)"
+  },
+  {
+    "id": "sec4_5",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 5,
+    "type": "single",
+    "question": "下列何者不是電腦病毒的特性？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "具有自我複製的能力",
+        "textVi": "Khả năng tự sao chép"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "具特殊之破壞技術",
+        "textVi": "Công nghệ phá hủy đặc biệt"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "關機再重新開機後會自動消失",
+        "textVi": "Nó sẽ tự động biến mất sau khi tắt và khởi động lại."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "會常駐在主記憶體中",
+        "textVi": "sẽ nằm trong bộ nhớ chính"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 關機再重新開機後會自動消失",
+    "questionVi": "Đặc điểm nào sau đây không phải là đặc điểm của virus máy tính?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 關機再重新開機後會自動消失 (Nó sẽ tự động biến mất sau khi tắt và khởi động lại.)"
+  },
+  {
+    "id": "sec4_6",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 6,
+    "type": "single",
+    "question": "重要資料欄的更新作業，為保留其過程的相關資料，以供核驗防範不法行為，可以利用下列什麼檔案？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "密碼檔",
+        "textVi": "tập tin mật khẩu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "異動檔",
+        "textVi": "Thay đổi thiết bị"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "備份檔",
+        "textVi": "tập tin sao lưu"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "日誌檔",
+        "textVi": "tập tin nhật ký"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 日誌檔",
+    "questionVi": "Khi cập nhật các trường thông tin quan trọng, để lưu giữ những thông tin liên quan trong quá trình xác minh, ngăn chặn các hoạt động vi phạm pháp luật, có thể sử dụng file nào sau đây?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 日誌檔 (tập tin nhật ký)"
+  },
+  {
+    "id": "sec4_7",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 7,
+    "type": "single",
+    "question": "下列敘述中何者不合乎資訊安全之概念？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "設定檔案存取權限，如只允許讀取，不准寫入",
+        "textVi": "Đặt quyền truy cập tập tin. Ví dụ, chỉ được phép đọc và không được phép viết."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "設定檔案密碼保護，只有擁有密碼之人才得以使用",
+        "textVi": "Đặt mật khẩu bảo vệ cho file để chỉ những người có mật khẩu mới sử dụng được"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "隨時將檔案備份，以備檔案資料被破壞時可回存使用",
+        "textVi": "Sao lưu tệp bất kỳ lúc nào để có thể khôi phục sử dụng nếu dữ liệu tệp bị hỏng."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "設定檔案資料公開，任何人皆可以使用",
+        "textVi": "Công khai thông tin hồ sơ để bất cứ ai cũng có thể sử dụng nó"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 設定檔案資料公開，任何人皆可以使用",
+    "questionVi": "Câu nào sau đây không phù hợp với khái niệm bảo mật thông tin?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 設定檔案資料公開，任何人皆可以使用 (Công khai thông tin hồ sơ để bất cứ ai cũng có thể sử dụng nó)"
+  },
+  {
+    "id": "sec4_8",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 8,
+    "type": "single",
+    "question": "在國民身分證號碼的設計中，最後一碼為檢查碼，請問這種設計在應用系統控制方面屬於哪一種控制？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "處理控制",
+        "textVi": "kiểm soát xử lý"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "資料檔案控制",
+        "textVi": "Kiểm soát tập tin dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "輸入控制",
+        "textVi": "kiểm soát đầu vào"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "輸出控制",
+        "textVi": "Kiểm soát đầu ra"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 處理控制",
+    "questionVi": "Trong thiết kế số chứng minh nhân dân, chữ số cuối cùng là mã kiểm tra. Thiết kế này thuộc loại điều khiển nào về mặt điều khiển hệ thống ứng dụng?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 處理控制 (kiểm soát xử lý)"
+  },
+  {
+    "id": "sec4_9",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 9,
+    "type": "single",
+    "question": "電腦化作業之後，通常會將檔案複製三份，而且分散存放在不同建築物內，這種做法在應用系統控制方面屬於哪一種控制？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "處理控制",
+        "textVi": "kiểm soát xử lý"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "資料檔案控制",
+        "textVi": "Kiểm soát tập tin dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "輸入控制",
+        "textVi": "kiểm soát đầu vào"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "輸出控制",
+        "textVi": "Kiểm soát đầu ra"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 資料檔案控制",
+    "questionVi": "Sau khi vi tính hóa, các tập tin thường được sao chép thành ba bản và được lưu trữ ở các tòa nhà khác nhau. Đây là loại kiểm soát nào về mặt kiểm soát hệ thống ứng dụng?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 資料檔案控制 (Kiểm soát tập tin dữ liệu)"
+  },
+  {
+    "id": "sec4_10",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 10,
+    "type": "single",
+    "question": "一般而言要達到完善之終端機安全管制措施，則必須完整做到",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "在終端機上加鎖，限制使用人員",
+        "textVi": "Thêm khóa trên thiết bị đầu cuối để hạn chế người dùng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "經常派安全人員追蹤考核",
+        "textVi": "Thường xuyên cử nhân viên an ninh theo dõi và tiến hành đánh giá"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "事前訂定防弊措施",
+        "textVi": "Thiết lập các biện pháp chống gian lận trước"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "事前訂定完善防弊措施，事後做追蹤考核，並將終端機配合主機系統一起管制",
+        "textVi": "Xây dựng và hoàn thiện các biện pháp chống gian lận trước, tiến hành đánh giá tiếp theo sau đó và kiểm soát các thiết bị đầu cuối cùng với hệ thống máy chủ"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 事前訂定完善防弊措施，事後做追蹤考核，並將終端機配合主機系統一起管制",
+    "questionVi": "Nói chung, để đạt được các biện pháp kiểm soát an ninh thiết bị đầu cuối hoàn hảo, nó phải được thực hiện đầy đủ.",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 事前訂定完善防弊措施，事後做追蹤考核，並將終端機配合主機系統一起管制 (Xây dựng và hoàn thiện các biện pháp chống gian lận trước, tiến hành đánh giá tiếp theo sau đó và kiểm soát các thiết bị đầu cuối cùng với hệ thống máy chủ)"
+  },
+  {
+    "id": "sec4_11",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 11,
+    "type": "single",
+    "question": "有關「資訊安全中電子簽名保密技術」之描述，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "電子簽名之技術不需解碼",
+        "textVi": "Công nghệ chữ ký điện tử không cần giải mã"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "若以設計問題的方法而論，電子簽名較公開鑰匙密碼法簡便",
+        "textVi": "Về phương pháp giải quyết vấn đề thiết kế, chữ ký điện tử đơn giản hơn mật mã khóa công khai"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "電子簽名乃是採用光筆、滑鼠等工具簽名，以供辨識",
+        "textVi": "Chữ ký điện tử được ký bằng các công cụ như bút đèn và chuột để nhận dạng."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "電子簽名乃是利用數字來代替票據必須由個人親自簽名的方法",
+        "textVi": "Chữ ký điện tử là phương pháp sử dụng con số để thay thế cho việc hóa đơn phải có chữ ký của cá nhân."
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 電子簽名乃是利用數字來代替票據必須由個人親自簽名的方法",
+    "questionVi": "Về mô tả “công nghệ bảo mật chữ ký điện tử trong bảo mật thông tin”, điều nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 電子簽名乃是利用數字來代替票據必須由個人親自簽名的方法 (Chữ ký điện tử là phương pháp sử dụng con số để thay thế cho việc hóa đơn phải có chữ ký của cá nhân.)"
+  },
+  {
+    "id": "sec4_12",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 12,
+    "type": "single",
+    "question": "下列有關「資訊安全中存取管制（Access Control）方法」之描述，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "為求系統安全顧慮不可銜接電腦網路",
+        "textVi": "Do lo ngại về bảo mật hệ thống, mạng máy tính không thể kết nối được"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "為求存取方便不需提供存取控制碼之設定",
+        "textVi": "Để thuận tiện cho việc truy cập, không cần thiết phải cung cấp cài đặt mã kiểm soát truy cập."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "在系統存取時不必考慮安全問題",
+        "textVi": "Không cần quan tâm đến vấn đề bảo mật khi truy cập hệ thống"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "系統應該提供網路存取控制碼之設定功能",
+        "textVi": "Hệ thống phải cung cấp chức năng cài đặt mã kiểm soát truy cập mạng"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 系統應該提供網路存取控制碼之設定功能",
+    "questionVi": "Mô tả nào sau đây về \"Phương pháp kiểm soát truy cập trong bảo mật thông tin\" là đúng?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 系統應該提供網路存取控制碼之設定功能 (Hệ thống phải cung cấp chức năng cài đặt mã kiểm soát truy cập mạng)"
+  },
+  {
+    "id": "sec4_13",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 13,
+    "type": "single",
+    "question": "有關「資訊安全中系統設備備援」之敘述，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "重要系統設備（含軟、硬體）必須有備援措施",
+        "textVi": "Các thiết bị hệ thống quan trọng (bao gồm cả phần mềm và phần cứng) phải có biện pháp dự phòng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "備援方法必須以 1:1 對應的方式才可",
+        "textVi": "Phương thức sao lưu phải tương ứng 1:1."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "遠端備援方式由於需佔空間且人力支援不易，故不必考慮",
+        "textVi": "Phương thức sao lưu từ xa cần dung lượng và khó hỗ trợ thủ công nên không cần phải cân nhắc."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "備援需花費更多費用，因此不必考慮備援",
+        "textVi": "Chi phí sao lưu cao hơn nên đừng lo lắng về việc sao lưu"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 重要系統設備（含軟、硬體）必須有備援措施",
+    "questionVi": "Về mô tả “sao lưu thiết bị hệ thống trong an toàn thông tin”, mô tả nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 重要系統設備（含軟、硬體）必須有備援措施 (Các thiết bị hệ thống quan trọng (bao gồm cả phần mềm và phần cứng) phải có biện pháp dự phòng)"
+  },
+  {
+    "id": "sec4_14",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 14,
+    "type": "single",
+    "question": "對於電腦及應用系統之備援措施，下列敘述何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "只需做軟體備援即可",
+        "textVi": "Chỉ cần sao lưu phần mềm"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "只需做硬體備援即可",
+        "textVi": "Chỉ cần sao lưu phần cứng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "重要電子資料必須存放防火櫃並分置不同地點",
+        "textVi": "Các dữ liệu điện tử quan trọng phải được lưu trữ trong tủ chống cháy và phân chia thành các vị trí khác nhau"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "顧及製作權及版權，為求備援則購置雙套軟體即可",
+        "textVi": "Xem xét quyền sản xuất và bản quyền, chỉ cần mua hai bộ phần mềm để sao lưu"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 重要電子資料必須存放防火櫃並分置不同地點",
+    "questionVi": "Về biện pháp sao lưu cho máy tính và hệ thống ứng dụng, nhận định nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 重要電子資料必須存放防火櫃並分置不同地點 (Các dữ liệu điện tử quan trọng phải được lưu trữ trong tủ chống cháy và phân chia thành các vị trí khác nhau)"
+  },
+  {
+    "id": "sec4_15",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 15,
+    "type": "single",
+    "question": "關於「防火牆」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "可以用軟體或硬體來實作防火牆",
+        "textVi": "Tường lửa có thể được thực hiện bằng phần mềm hoặc phần cứng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "可以管制企業內外電腦相互之間的資料傳輸",
+        "textVi": "Có thể kiểm soát việc truyền tải dữ liệu giữa các máy tính trong và ngoài doanh nghiệp"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可以隔絕來自外部網路的攻擊性網路封包",
+        "textVi": "Có thể chặn các gói mạng tấn công từ mạng bên ngoài"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "無法封鎖來自內部網路的對外攻擊行為",
+        "textVi": "Không chặn được các cuộc tấn công từ bên ngoài vào mạng nội bộ"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 無法封鎖來自內部網路的對外攻擊行為",
+    "questionVi": "Về mô tả về \"tường lửa\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 無法封鎖來自內部網路的對外攻擊行為 (Không chặn được các cuộc tấn công từ bên ngoài vào mạng nội bộ)"
+  },
+  {
+    "id": "sec4_16",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 16,
+    "type": "single",
+    "question": "為了避免資料庫破壞後無法回復，除了定期備份外，最重要還要做到下列哪項工作？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "管制使用",
+        "textVi": "sử dụng theo quy định"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "人工記錄",
+        "textVi": "Ghi thủ công"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "隨時記錄變動日誌檔",
+        "textVi": "Giữ nhật ký thay đổi bất cứ lúc nào"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "修改程式",
+        "textVi": "Sửa đổi chương trình"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 隨時記錄變動日誌檔",
+    "questionVi": "Để tránh trường hợp cơ sở dữ liệu không thể phục hồi sau khi bị hư hỏng, ngoài việc sao lưu thông thường, nhiệm vụ nào sau đây là quan trọng nhất?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 隨時記錄變動日誌檔 (Giữ nhật ký thay đổi bất cứ lúc nào)"
+  },
+  {
+    "id": "sec4_17",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 17,
+    "type": "single",
+    "question": "在做遠端資料傳輸時，為避免資料被竊取，我們可以採用何種保護措施？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "將資料壓縮",
+        "textVi": "Nén dữ liệu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "將資料解壓縮",
+        "textVi": "Giải nén dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "將資料加密",
+        "textVi": "Mã hóa dữ liệu"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "將資料解密",
+        "textVi": "giải mã dữ liệu"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 將資料加密",
+    "questionVi": "Khi truyền dữ liệu từ xa, chúng ta có thể thực hiện những biện pháp bảo vệ nào để ngăn chặn dữ liệu bị đánh cắp?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 將資料加密 (Mã hóa dữ liệu)"
+  },
+  {
+    "id": "sec4_18",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 18,
+    "type": "single",
+    "question": "有關「網路防火牆」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "外部防火牆無法防止內賊對內部的侵害",
+        "textVi": "Tường lửa bên ngoài không thể ngăn chặn sự xâm nhập nội bộ từ kẻ trộm nội bộ"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "防火牆能管制封包的流向",
+        "textVi": "Tường lửa có thể kiểm soát luồng gói tin"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "防火牆可以阻隔外部網路進入內部系統",
+        "textVi": "Tường lửa có thể chặn các mạng bên ngoài xâm nhập vào hệ thống nội bộ"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "防火牆可以防止任何病毒的入侵",
+        "textVi": "Tường lửa có thể ngăn chặn mọi sự xâm nhập của virus"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 防火牆可以防止任何病毒的入侵",
+    "questionVi": "Về mô tả về \"tường lửa mạng\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 防火牆可以防止任何病毒的入侵 (Tường lửa có thể ngăn chặn mọi sự xâm nhập của virus)"
+  },
+  {
+    "id": "sec4_19",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 19,
+    "type": "single",
+    "question": "完善的資訊安全系統，以足夠之關卡，防止使用者透過程式去存取不是他可以存取之資料，這種觀念為",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "監視性",
+        "textVi": "Giám sát"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "資料存取控制",
+        "textVi": "kiểm soát truy cập dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "獨立性",
+        "textVi": "độc lập"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "識別",
+        "textVi": "nhận dạng"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 資料存取控制",
+    "questionVi": "Một hệ thống bảo mật thông tin hoàn chỉnh sử dụng đủ mức độ để ngăn chặn người dùng truy cập vào những dữ liệu mà họ không thể truy cập thông qua các chương trình. Khái niệm này là",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 資料存取控制 (kiểm soát truy cập dữ liệu)"
+  },
+  {
+    "id": "sec4_20",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 20,
+    "type": "single",
+    "question": "下列何者是錯誤的「系統安全措施」？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "系統操作者統一保管密碼",
+        "textVi": "Người vận hành hệ thống giữ mật khẩu thống nhất"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "資料加密",
+        "textVi": "Mã hóa dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "密碼變更",
+        "textVi": "Thay đổi mật khẩu"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "公布之電子文件設定成唯讀檔",
+        "textVi": "Các tài liệu điện tử đã xuất bản được đặt thành các tệp chỉ đọc"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 系統操作者統一保管密碼",
+    "questionVi": "Điều nào sau đây là \"biện pháp bảo mật hệ thống\" sai?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 系統操作者統一保管密碼 (Người vận hành hệ thống giữ mật khẩu thống nhất)"
+  },
+  {
+    "id": "sec4_21",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 21,
+    "type": "single",
+    "question": "若在使用個人電腦時，發現螢幕上有異常之反白、閃爍或電腦執行速度減慢等可能中毒之現象，此時使用者應做何種處置比較適宜？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "立即結束程式之執行，關掉電源，再以原版軟體開機",
+        "textVi": "Kết thúc ngay việc thực thi chương trình, tắt nguồn rồi khởi động lại với phần mềm gốc"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "將可能中毒之檔案刪除",
+        "textVi": "Xóa các tập tin có thể bị nhiễm độc"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "立即放入原版軟體並以 Ctrl+Alt+Del 重新開機",
+        "textVi": "Đưa ngay phần mềm gốc vào và khởi động lại bằng Ctrl+Alt+Del"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "立即結束原程式之執行，並用解毒軟體解毒",
+        "textVi": "Kết thúc ngay việc thực hiện chương trình gốc và sử dụng phần mềm thải độc để giải độc."
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 立即結束程式之執行，關掉電源，再以原版軟體開機",
+    "questionVi": "Nếu khi sử dụng máy tính cá nhân, màn hình xuất hiện hiện tượng trắng xóa hoặc nhấp nháy bất thường hoặc tốc độ thực thi của máy tính chậm lại, có thể là hiện tượng ngộ độc, người dùng lúc này nên làm gì?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 立即結束程式之執行，關掉電源，再以原版軟體開機 (Kết thúc ngay việc thực thi chương trình, tắt nguồn rồi khởi động lại với phần mềm gốc)"
+  },
+  {
+    "id": "sec4_22",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 22,
+    "type": "single",
+    "question": "Application Gateway 是用來限制對超過防火牆界限之服務，下列何者不是在 Internet 上普遍實作的 Application Gateway？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "Mail gateway",
+        "textVi": "Mail gateway"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "Proxy",
+        "textVi": "Proxy"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "Hub",
+        "textVi": "Hub"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "Server filter",
+        "textVi": "Server filter"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) Hub",
+    "questionVi": "Cổng ứng dụng được sử dụng để hạn chế các dịch vụ vượt quá ranh giới tường lửa. Điều nào sau đây không phải là Cổng ứng dụng được triển khai phổ biến trên Internet?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) Hub (Hub)"
+  },
+  {
+    "id": "sec4_23",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 23,
+    "type": "single",
+    "question": "有關 RFC 1108 所說明之 IPSO（IP Security Options）之敘述，下列何者不正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "IPSO 是在網路通訊協定中之實體層運作",
+        "textVi": "IPSO hoạt động ở lớp vật lý của giao thức Internet"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "IPSO 是美國國防部 DOD 所使用的一種安全性規格",
+        "textVi": "IPSO là một đặc tả bảo mật được Bộ Quốc phòng Hoa Kỳ DOD sử dụng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "運用 IPdatagram 標頭的變動長度 Options 欄位標記出 datagram 所裝載資料之機密性",
+        "textVi": "Sử dụng trường Tùy chọn có độ dài thay đổi của tiêu đề IPdatagram để đánh dấu tính bảo mật của dữ liệu được tải bởi datagram."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "IPSO 之主要觀念為 datagram 安全性標記",
+        "textVi": "Khái niệm chính của IPSO là thẻ bảo mật datagram"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) IPSO 是在網路通訊協定中之實體層運作",
+    "questionVi": "Về mô tả của IPSO (Tùy chọn bảo mật IP) được mô tả trong RFC 1108, điều nào sau đây là không chính xác?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) IPSO 是在網路通訊協定中之實體層運作 (IPSO hoạt động ở lớp vật lý của giao thức Internet)"
+  },
+  {
+    "id": "sec4_24",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 24,
+    "type": "single",
+    "question": "關於「防火牆」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "防火牆乃是過濾器（Filter）與 Gateway 的集合",
+        "textVi": "Tường lửa là tập hợp các bộ lọc và cổng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "防火牆用來將可信賴的網路保護在一個區域性管理的安全範圍內",
+        "textVi": "Tường lửa được sử dụng để bảo vệ các mạng đáng tin cậy trong phạm vi bảo mật được quản lý theo khu vực"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "防火牆大量運用於區域網路中，無法運用於廣域網路",
+        "textVi": "Tường lửa được sử dụng rộng rãi trong các mạng cục bộ và không thể sử dụng được trong các mạng diện rộng."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "防火牆可用來將外界無法信賴之網路隔開",
+        "textVi": "Tường lửa có thể được sử dụng để cô lập các mạng không được thế giới bên ngoài tin cậy"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 防火牆大量運用於區域網路中，無法運用於廣域網路",
+    "questionVi": "Về mô tả về \"tường lửa\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 防火牆大量運用於區域網路中，無法運用於廣域網路 (Tường lửa được sử dụng rộng rãi trong các mạng cục bộ và không thể sử dụng được trong các mạng diện rộng.)"
+  },
+  {
+    "id": "sec4_25",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 25,
+    "type": "single",
+    "question": "關於「非對稱式密碼系統」之敘述，下列何者不正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "1976 年以後所發展出來之公開金匙密碼系統即是屬於非對稱式密碼系統",
+        "textVi": "Hệ thống mật mã khóa vàng công khai được phát triển sau năm 1976 là hệ thống mật mã bất đối xứng."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "非對稱式密碼系統之加密金匙及解密金匙都是可以公開的",
+        "textVi": "Cả khóa mã hóa và khóa giải mã của hệ thống mật mã bất đối xứng đều có thể được công khai."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "屬於雙密匙系統",
+        "textVi": "Thuộc hệ thống Dual Key"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "主要特性是系統的安全分析簡單明暸,但加解密運算過程費時",
+        "textVi": "Đặc điểm chính là việc phân tích bảo mật của hệ thống rất đơn giản và rõ ràng, tuy nhiên quá trình hoạt động mã hóa và giải mã lại tốn nhiều thời gian."
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 非對稱式密碼系統之加密金匙及解密金匙都是可以公開的",
+    "questionVi": "Về mô tả \"hệ thống mật mã bất đối xứng\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 非對稱式密碼系統之加密金匙及解密金匙都是可以公開的 (Cả khóa mã hóa và khóa giải mã của hệ thống mật mã bất đối xứng đều có thể được công khai.)"
+  },
+  {
+    "id": "sec4_26",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 26,
+    "type": "single",
+    "question": "在分散式開放系統下的安全管理系統中，下列何者不是該系統至少須具備之功能？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "驗證（Authentication）",
+        "textVi": "Xác thực"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "授權（Authorization）",
+        "textVi": "Ủy quyền"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "稽查（Auditing）",
+        "textVi": "Kiểm toán"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "回答（Answering）",
+        "textVi": "Trả lời"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 回答（Answering）",
+    "questionVi": "Trong hệ thống quản lý bảo mật theo hệ thống mở phân tán, chức năng nào sau đây không phải là chức năng tối thiểu mà hệ thống phải có?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 回答（Answering） (Trả lời)"
+  },
+  {
+    "id": "sec4_27",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 27,
+    "type": "single",
+    "question": "下列何者不是資訊安全的防護措施？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "備份軟體",
+        "textVi": "Phần mềm sao lưu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "採用合法軟體",
+        "textVi": "Sử dụng phần mềm hợp pháp"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "小問題組合成大問題",
+        "textVi": "Những vấn đề nhỏ gộp lại thành vấn đề lớn"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "可確認檔案的傳輸",
+        "textVi": "Chuyển tập tin có thể xác nhận"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 小問題組合成大問題",
+    "questionVi": "Biện pháp nào sau đây không phải là biện pháp bảo vệ an toàn thông tin?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 小問題組合成大問題 (Những vấn đề nhỏ gộp lại thành vấn đề lớn)"
+  },
+  {
+    "id": "sec4_28",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 28,
+    "type": "single",
+    "question": "電腦犯罪中，一點一滴偷取金錢的方法稱為？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "義大利臘腸技術",
+        "textVi": "công nghệ xúc xích Ý"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "特洛依木馬",
+        "textVi": "ngựa thành Troy"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "藍領犯罪",
+        "textVi": "tội phạm cổ xanh"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "資料騙取",
+        "textVi": "Lừa đảo thông tin"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 義大利臘腸技術",
+    "questionVi": "Trong tội phạm máy tính, phương thức trộm tiền từng chút một được gọi là gì?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 義大利臘腸技術 (công nghệ xúc xích Ý)"
+  },
+  {
+    "id": "sec4_29",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 29,
+    "type": "single",
+    "question": "一部專門用來過濾內外部網路間通訊的電腦稱為？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "熱站",
+        "textVi": "trạm nóng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "疫苗",
+        "textVi": "vắc xin"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "冷站",
+        "textVi": "trạm lạnh"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "防火牆",
+        "textVi": "tường lửa"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 防火牆",
+    "questionVi": "Máy tính được thiết kế đặc biệt để lọc thông tin liên lạc giữa mạng nội bộ và mạng bên ngoài được gọi là gì?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 防火牆 (tường lửa)"
+  },
+  {
+    "id": "sec4_30",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 30,
+    "type": "single",
+    "question": "為了避免硬體的破壞，每一電腦組織應有？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "生物技術",
+        "textVi": "Công nghệ sinh học"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "編碼標準",
+        "textVi": "tiêu chuẩn mã hóa"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "問題發現計劃",
+        "textVi": "kế hoạch phát hiện vấn đề"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "活動標誌組",
+        "textVi": "bộ logo hoạt động"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 問題發現計劃",
+    "questionVi": "Để tránh hư hỏng phần cứng, mọi tổ chức máy tính nên làm gì?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 問題發現計劃 (kế hoạch phát hiện vấn đề)"
+  },
+  {
+    "id": "sec4_31",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 31,
+    "type": "single",
+    "question": "所有電腦化系統中最弱的環節為？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "人",
+        "textVi": "mọi người"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "密碼",
+        "textVi": "mật khẩu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "硬體",
+        "textVi": "phần cứng"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "軟體",
+        "textVi": "phần mềm"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 人",
+    "questionVi": "Liên kết yếu nhất trong bất kỳ hệ thống máy tính nào là gì?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 人 (mọi người)"
+  },
+  {
+    "id": "sec4_32",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 32,
+    "type": "single",
+    "question": "下列哪一項無法指向「無現金社會」？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "自動提款機",
+        "textVi": "ATM"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "信用卡",
+        "textVi": "thẻ tín dụng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "編碼晶片",
+        "textVi": "chip mã hóa"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "電子資金轉帳",
+        "textVi": "chuyển tiền điện tử"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 自動提款機",
+    "questionVi": "Điều nào sau đây không chỉ đến một \"xã hội không tiền mặt\"?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 自動提款機 (ATM)"
+  },
+  {
+    "id": "sec4_33",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 33,
+    "type": "single",
+    "question": "下列哪一項不是管制進入電腦系統的措施？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "名牌",
+        "textVi": "thương hiệu nổi tiếng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "密碼",
+        "textVi": "mật khẩu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "不斷電系統",
+        "textVi": "Hệ thống cung cấp điện liên tục"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "門鎖",
+        "textVi": "khóa cửa"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 不斷電系統",
+    "questionVi": "Biện pháp nào sau đây không phải là biện pháp kiểm soát việc truy cập vào hệ thống máy tính?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 不斷電系統 (Hệ thống cung cấp điện liên tục)"
+  },
+  {
+    "id": "sec4_34",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 34,
+    "type": "single",
+    "question": "「Taiwan-NO.1」是屬於哪一型病毒？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "檔案型",
+        "textVi": "Loại tệp"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "開機型",
+        "textVi": "Mô hình khởi nghiệp"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "混合型",
+        "textVi": "lai"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "巨集型",
+        "textVi": "Vĩ mô"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 巨集型",
+    "questionVi": "\"Taiwan-NO.1\" thuộc loại virus nào?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 巨集型 (Vĩ mô)"
+  },
+  {
+    "id": "sec4_35",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 35,
+    "type": "single",
+    "question": "有關「防火牆」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "防火牆無法防止內賊對內的侵害，根據經驗，許多入侵或犯罪行為都是自己人或熟知內部網路佈局的人做的",
+        "textVi": "Tường lửa không thể ngăn chặn sự xâm nhập nội bộ từ kẻ trộm nội bộ. Theo kinh nghiệm, nhiều vụ xâm nhập hoặc tội phạm được thực hiện bởi chính người của mình hoặc những người quen thuộc với cách bố trí mạng nội bộ."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "防火牆基本上只管制封包的流向，它無法偵測出外界假造的封包，任何人皆可製造假來源位址的封包",
+        "textVi": "Tường lửa về cơ bản chỉ kiểm soát luồng gói tin. Nó không thể phát hiện các gói giả mạo từ bên ngoài. Bất cứ ai cũng có thể tạo các gói có địa chỉ nguồn giả."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "防火牆無法確保連線的可信度，一但連線涉及外界公眾網路，極有可能被竊聽或劫奪，除非連線另行加密保護",
+        "textVi": "Tường lửa không thể đảm bảo độ tin cậy của các kết nối. Khi một kết nối liên quan đến mạng công cộng bên ngoài, rất có thể nó sẽ bị nghe lén hoặc chiếm quyền điều khiển, trừ khi kết nối đó được mã hóa và bảo vệ theo cách khác."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "防火牆可以防止病毒的入侵",
+        "textVi": "Tường lửa có thể ngăn chặn sự xâm nhập của virus"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 防火牆可以防止病毒的入侵",
+    "questionVi": "Về mô tả về \"tường lửa\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 防火牆可以防止病毒的入侵 (Tường lửa có thể ngăn chặn sự xâm nhập của virus)"
+  },
+  {
+    "id": "sec4_36",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 36,
+    "type": "single",
+    "question": "下列何者是一個用來存放與管理通訊錄及我們在網路上付費的信用卡資料，以確保交易時各項資料的儲存或傳送時的隱密性與安全性？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "電子錢包",
+        "textVi": "ví điện tử"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "商店伺服器",
+        "textVi": "máy chủ cửa hàng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "付款轉接站",
+        "textVi": "trạm trung chuyển thanh toán"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "認證中心",
+        "textVi": "Trung tâm chứng nhận"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 電子錢包",
+    "questionVi": "Điều nào sau đây được sử dụng để lưu trữ và quản lý sổ địa chỉ và thông tin thẻ tín dụng mà chúng tôi thanh toán trực tuyến nhằm đảm bảo tính bảo mật và an toàn cho việc lưu trữ hoặc truyền tải các thông tin khác nhau trong quá trình giao dịch?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 電子錢包 (ví điện tử)"
+  },
+  {
+    "id": "sec4_37",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 37,
+    "type": "single",
+    "question": "一個成功的安全環境之首要部分是建立什麼？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "安全政策白皮書",
+        "textVi": "Sách trắng về chính sách bảo mật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "認證中心",
+        "textVi": "Trung tâm chứng nhận"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "安全超文字傳輸協定",
+        "textVi": "Giao thức truyền siêu văn bản an toàn"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "BBS",
+        "textVi": "BBS"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 安全政策白皮書",
+    "questionVi": "Phần đầu tiên của việc thiết lập một môi trường bảo mật thành công là gì?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 安全政策白皮書 (Sách trắng về chính sách bảo mật)"
+  },
+  {
+    "id": "sec4_38",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 38,
+    "type": "single",
+    "question": "下列何者不是存取無線網路 AP（Access Point）的安全機制方法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "SSID（Service Set Identifier）",
+        "textVi": "SSID (Mã định danh bộ dịch vụ)"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "MAC（Media Access Control）Address Control",
+        "textVi": "Kiểm soát địa chỉ MAC (Kiểm soát truy cập phương tiện)"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "WPA（Wi-Fi Protected Access）加密",
+        "textVi": "Mã hóa WPA (Truy cập được bảo vệ Wi-Fi)"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "WEP（Wired Equivalent Privacy）加密",
+        "textVi": "Mã hóa WEP (Quyền riêng tư tương đương có dây)"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) SSID（Service Set Identifier）",
+    "questionVi": "Phương pháp nào sau đây không phải là phương pháp cơ chế bảo mật để truy cập AP (Điểm truy cập) mạng không dây?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) SSID（Service Set Identifier） (SSID (Mã định danh bộ dịch vụ))"
+  },
+  {
+    "id": "sec4_39",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 39,
+    "type": "single",
+    "question": "目前資訊安全規範的目的，主要是為了保護組織或個人的重要資訊資產，當評鑑所擁有的資訊資產價值時，下列何者不是必要的評估準則？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "機密性（Confidentiality）",
+        "textVi": "Bảo mật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "完整性（Integrity）",
+        "textVi": "Chính trực"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可用性（Availability）",
+        "textVi": "sẵn có"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "弱點性（Vulnerability）",
+        "textVi": "Tính dễ bị tổn thương"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 弱點性（Vulnerability）",
+    "questionVi": "Mục đích của các quy định an toàn thông tin hiện hành chủ yếu là để bảo vệ tài sản thông tin quan trọng của tổ chức, cá nhân. Khi đánh giá giá trị tài sản thông tin sở hữu, tiêu chí nào sau đây không phải là tiêu chí đánh giá cần thiết?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 弱點性（Vulnerability） (Tính dễ bị tổn thương)"
+  },
+  {
+    "id": "sec4_40",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 40,
+    "type": "single",
+    "question": "有關「字典攻擊法」之描述，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "使用字典上有的字來測試密碼",
+        "textVi": "Kiểm tra mật khẩu bằng từ điển"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "使用亂數測試密碼",
+        "textVi": "Kiểm tra mật khẩu bằng số ngẫu nhiên"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "將常見的密碼當作字典資料庫來測試密碼",
+        "textVi": "Sử dụng các mật khẩu thông dụng làm từ điển để kiểm tra mật khẩu"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "使用各國語言測試密碼",
+        "textVi": "Kiểm tra mật khẩu bằng nhiều ngôn ngữ khác nhau"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 將常見的密碼當作字典資料庫來測試密碼",
+    "questionVi": "Về mô tả về \"Tấn công từ điển\", điều nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 將常見的密碼當作字典資料庫來測試密碼 (Sử dụng các mật khẩu thông dụng làm từ điển để kiểm tra mật khẩu)"
+  },
+  {
+    "id": "sec4_41",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 41,
+    "type": "single",
+    "question": "有關「在拍賣網站購物時防止詐欺的方法」，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "應先仔細閱讀拍賣商品說明，並確認商品保存狀況",
+        "textVi": "Bạn nên đọc kỹ mô tả của vật phẩm đấu giá và xác nhận tình trạng bảo quản của vật phẩm."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "與賣家私下交易，以獲取較便宜的價格",
+        "textVi": "Giao dịch riêng với người bán để có được giá rẻ hơn"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可選擇較安全的付費方式",
+        "textVi": "Chọn phương thức thanh toán an toàn hơn"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "應先了解買家與賣家相互應有的責任與義務",
+        "textVi": "Trước tiên bạn nên hiểu trách nhiệm và nghĩa vụ chung của người mua và người bán"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 與賣家私下交易，以獲取較便宜的價格",
+    "questionVi": "Về “Cách chống gian lận khi mua sắm trên các trang đấu giá”, câu nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 與賣家私下交易，以獲取較便宜的價格 (Giao dịch riêng với người bán để có được giá rẻ hơn)"
+  },
+  {
+    "id": "sec4_42",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 42,
+    "type": "single",
+    "question": "有關「預防手機詐騙」之敘述，下列何者為最適宜的作法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "注意是否有來電顯示",
+        "textVi": "Hãy chú ý xem có ID người gọi hay không"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "將手機關機",
+        "textVi": "Tắt điện thoại của bạn"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "接到可疑電話，不隨便依照對方指示去做",
+        "textVi": "Khi nhận được cuộc gọi đáng ngờ, đừng tùy tiện làm theo hướng dẫn của người gọi"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "回撥電話給對方以求證是否為手機詐騙",
+        "textVi": "Gọi lại cho bên kia để xác minh xem đó có phải là lừa đảo qua điện thoại di động không"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 接到可疑電話，不隨便依照對方指示去做",
+    "questionVi": "Về mô tả “ngăn chặn lừa đảo qua điện thoại di động”, cách tiếp cận nào sau đây là phù hợp nhất?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 接到可疑電話，不隨便依照對方指示去做 (Khi nhận được cuộc gọi đáng ngờ, đừng tùy tiện làm theo hướng dẫn của người gọi)"
+  },
+  {
+    "id": "sec4_43",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 43,
+    "type": "single",
+    "question": "我的電腦已經安裝了防火牆，所以不需要再安裝防毒軟體？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "是，不需要重複的功能",
+        "textVi": "Có, không cần chức năng trùng lặp"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "不是，防火牆跟防毒軟體的主要功能不一樣",
+        "textVi": "Không, chức năng chính của tường lửa và phần mềm diệt virus là khác nhau"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "不是，防毒軟體能阻擋垃圾郵件",
+        "textVi": "Không, phần mềm diệt virus có thể chặn thư rác"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "是，防毒軟體價格比較貴",
+        "textVi": "Có, phần mềm diệt virus đắt hơn"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 不是，防火牆跟防毒軟體的主要功能不一樣",
+    "questionVi": "Máy tính của tôi đã cài đặt tường lửa rồi nên không cần cài đặt phần mềm diệt virus nữa?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 不是，防火牆跟防毒軟體的主要功能不一樣 (Không, chức năng chính của tường lửa và phần mềm diệt virus là khác nhau)"
+  },
+  {
+    "id": "sec4_44",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 44,
+    "type": "single",
+    "question": "「登入密碼」通常是用來滿足下列哪一項安全性之需求？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "身分識別（Authentication）",
+        "textVi": "Xác thực"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "機密性（Confidentiality）",
+        "textVi": "Bảo mật"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "不可否認性（Non-repudiation）",
+        "textVi": "Chống chối bỏ"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "完整性（Integrity）",
+        "textVi": "Chính trực"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 身分識別（Authentication）",
+    "questionVi": "\"Mật khẩu đăng nhập\" thường được sử dụng để đáp ứng yêu cầu bảo mật nào sau đây?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 身分識別（Authentication） (Xác thực)"
+  },
+  {
+    "id": "sec4_45",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 45,
+    "type": "single",
+    "question": "企業的可接受風險等級如何決定最恰當？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "由評鑑的同仁決定",
+        "textVi": "Được xác định bởi người đánh giá"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "由臨時開會決定",
+        "textVi": "quyết định bằng cuộc họp tạm thời"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "由資安公司的資安顧問建議決定",
+        "textVi": "Việc này do chuyên gia tư vấn bảo mật thông tin của công ty bảo mật thông tin quyết định."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "事先定義好準則，由管理階層裁定",
+        "textVi": "Xác định trước các tiêu chí và để cấp quản lý quyết định"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 事先定義好準則，由管理階層裁定",
+    "questionVi": "Cách thích hợp nhất để xác định mức độ rủi ro có thể chấp nhận được đối với doanh nghiệp là gì?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 事先定義好準則，由管理階層裁定 (Xác định trước các tiêu chí và để cấp quản lý quyết định)"
+  },
+  {
+    "id": "sec4_46",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 46,
+    "type": "single",
+    "question": "「系統在檢查使用者的密碼設定時，會作某些特性的限制或規定」，下列對於這些特性的敘述何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "密碼有效性",
+        "textVi": "Hiệu lực của mật khẩu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "禁止更新密碼時延用舊密碼",
+        "textVi": "Vô hiệu hóa việc sử dụng mật khẩu cũ khi cập nhật mật khẩu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "禁止不同使用者的密碼相同",
+        "textVi": "Ngăn chặn những người dùng khác nhau có cùng một mật khẩu"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "密碼必須有一定困難度",
+        "textVi": "Mật khẩu phải khó"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 禁止不同使用者的密碼相同",
+    "questionVi": "“Khi hệ thống kiểm tra cài đặt mật khẩu của người dùng, nó sẽ áp đặt các hạn chế hoặc quy định đối với một số tính năng nhất định.” Mô tả nào sau đây về các đặc điểm này là sai?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 禁止不同使用者的密碼相同 (Ngăn chặn những người dùng khác nhau có cùng một mật khẩu)"
+  },
+  {
+    "id": "sec4_47",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 47,
+    "type": "single",
+    "question": "下列有關於「弱點」的描述，何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "弱點是一種使用者操作上的錯誤或瑕疵",
+        "textVi": "Điểm yếu là lỗi của người dùng hoặc sai sót trong hoạt động"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "弱點存在與暴露可能導致有心人士利用作為入侵途徑",
+        "textVi": "Sự tồn tại và bộc lộ các lỗ hổng có thể cho phép các bên độc hại khai thác chúng như một phương tiện xâm nhập."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "弱點可能導致程式運作出現非預期結果而造成程式效能上的損失或進一步的權益損害",
+        "textVi": "Những điểm yếu có thể dẫn đến những kết quả không mong muốn trong quá trình vận hành chương trình, dẫn đến mất hiệu quả thực hiện chương trình hoặc gây thiệt hại thêm về quyền và lợi ích."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "管理員若未能即時取得弱點資訊與修正檔將導致被入侵的可能性增加",
+        "textVi": "Nếu quản trị viên không thể lấy được thông tin về lỗ hổng và sửa các tệp trong thời gian thực thì khả năng bị xâm phạm sẽ tăng lên."
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 弱點是一種使用者操作上的錯誤或瑕疵",
+    "questionVi": "Mô tả nào sau đây về “điểm yếu” là sai?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 弱點是一種使用者操作上的錯誤或瑕疵 (Điểm yếu là lỗi của người dùng hoặc sai sót trong hoạt động)"
+  },
+  {
+    "id": "sec4_48",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 48,
+    "type": "single",
+    "question": "「資訊安全」的三個面向不包含下列何者？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "機密性（Confidentiality）",
+        "textVi": "Bảo mật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "可用性（Availability）",
+        "textVi": "sẵn có"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "透明性（Transparency）",
+        "textVi": "Minh bạch"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "完整性（Integrity）",
+        "textVi": "Chính trực"
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 透明性（Transparency）",
+    "questionVi": "Điều nào sau đây không bao gồm ba khía cạnh của \"bảo mật thông tin\"?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 透明性（Transparency） (Minh bạch)"
+  },
+  {
+    "id": "sec4_49",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 49,
+    "type": "single",
+    "question": "請問下列哪一個網址有使用 SSL 加密？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "http://www.security.com/",
+        "textVi": "http://www.security.com/"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "https://www.safe.com.tw/",
+        "textVi": "https://www.safe.com.tw/"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "httpl://www.bank.com/",
+        "textVi": "httpl://www.bank.com/"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "httpd://www.tbank.com.tw/",
+        "textVi": "httpd://www.tbank.com.tw/"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) https://www.safe.com.tw/",
+    "questionVi": "URL nào sau đây sử dụng mã hóa SSL?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) https://www.safe.com.tw/ (https://www.safe.com.tw/)"
+  },
+  {
+    "id": "sec4_50",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 50,
+    "type": "single",
+    "question": "執行資料備份時，最需要注意下列何項？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "電腦有沒有安裝燒錄機",
+        "textVi": "Có một ổ ghi được cài đặt trên máy tính?"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "備份資料時，一定要連防毒軟體一起備份",
+        "textVi": "Khi sao lưu dữ liệu nhớ sao lưu bằng phần mềm diệt virus nhé"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "網路頻寬速度是不是夠快",
+        "textVi": "Băng thông mạng có đủ nhanh không?"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "備份資料有沒有中毒",
+        "textVi": "Dữ liệu sao lưu có bị nhiễm virus không?"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 備份資料有沒有中毒",
+    "questionVi": "Khi thực hiện sao lưu dữ liệu, bạn nên chú ý điều gì nhất sau đây?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 備份資料有沒有中毒 (Dữ liệu sao lưu có bị nhiễm virus không?)"
+  },
+  {
+    "id": "sec4_51",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 51,
+    "type": "single",
+    "question": "「社交工程」造成資訊安全極大威脅的原因在於下列何者？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "破壞資訊服務可用性，使企業服務中斷",
+        "textVi": "Phá hủy tính sẵn có của các dịch vụ thông tin và làm gián đoạn các dịch vụ của doanh nghiệp"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "隱匿性高，不易追查惡意者",
+        "textVi": "Khả năng che giấu cao, gây khó khăn cho việc truy tìm các tác nhân độc hại"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "惡意人士不需要具備頂尖的電腦專業技術即可輕易地避過了企業的軟硬體安全防護",
+        "textVi": "Các tác nhân độc hại không cần chuyên môn máy tính nâng cao để dễ dàng vượt qua các biện pháp bảo vệ bảo mật phần mềm và phần cứng của công ty"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "利用通訊埠掃描（Port Scan）方式，無從防範",
+        "textVi": "Không có cách nào để ngăn chặn nó bằng cách sử dụng phương pháp Quét cổng."
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 惡意人士不需要具備頂尖的電腦專業技術即可輕易地避過了企業的軟硬體安全防護",
+    "questionVi": "Điều nào sau đây là lý do tại sao \"kỹ thuật xã hội\" gây ra mối đe dọa lớn đối với an ninh thông tin?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 惡意人士不需要具備頂尖的電腦專業技術即可輕易地避過了企業的軟硬體安全防護 (Các tác nhân độc hại không cần chuyên môn máy tính nâng cao để dễ dàng vượt qua các biện pháp bảo vệ bảo mật phần mềm và phần cứng của công ty)"
+  },
+  {
+    "id": "sec4_52",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 52,
+    "type": "single",
+    "question": "為保障電腦資料安全，備份動作是必要的執行措施；關於「資料備份」之敘述，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "程式檔案一定要備份，資料檔案涉及個資不宜備份",
+        "textVi": "Các tập tin chương trình phải được sao lưu. Không nên sao lưu các tập tin dữ liệu liên quan đến thông tin cá nhân."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "除非正在使用的檔案損毀，否則備份資料檔案絕對不能拿出來使用",
+        "textVi": "Trừ khi file đang sử dụng bị hỏng, không được lấy file dữ liệu dự phòng ra để sử dụng."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "使用中的檔案與備份資料應該放在一起，便於時常進行備份更新，才能發揮備份效果",
+        "textVi": "Các tập tin đang sử dụng và dữ liệu sao lưu nên được giữ cùng nhau để thuận tiện cho việc sao lưu, cập nhật thường xuyên nhằm phát huy tối đa hiệu quả sao lưu."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "備份資料檔案也是重要資產，在備份時進行加密是提高資料安全的作法",
+        "textVi": "Các tập tin dữ liệu sao lưu cũng là tài sản quan trọng. Mã hóa chúng trong quá trình sao lưu là một cách để cải thiện tính bảo mật dữ liệu."
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 備份資料檔案也是重要資產，在備份時進行加密是提高資料安全的作法",
+    "questionVi": "Để bảo vệ an toàn dữ liệu máy tính, sao lưu là biện pháp thực hiện cần thiết. Về mô tả \"sao lưu dữ liệu\", điều nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 備份資料檔案也是重要資產，在備份時進行加密是提高資料安全的作法 (Các tập tin dữ liệu sao lưu cũng là tài sản quan trọng. Mã hóa chúng trong quá trình sao lưu là một cách để cải thiện tính bảo mật dữ liệu.)"
+  },
+  {
+    "id": "sec4_53",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 53,
+    "type": "single",
+    "question": "關於「資訊環保」之敘述，下列何者錯誤?",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "綠色電腦是指從產品的設計、製造、使用到丟棄的過程都符合環保要求",
+        "textVi": "Máy tính xanh đề cập đến các sản phẩm tuân thủ các yêu cầu về môi trường từ thiết kế, sản xuất, sử dụng đến thải bỏ."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "能源之星計畫最初是以電腦產品為主，後來擴展至辦公設備與建築",
+        "textVi": "Chương trình Energy Star ban đầu tập trung vào các sản phẩm máy tính và sau đó mở rộng sang thiết bị văn phòng và tòa nhà."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "綠色軟體的特性是不需安裝或修改系統設定檔便可使用",
+        "textVi": "Đặc điểm của phần mềm xanh là có thể sử dụng mà không cần cài đặt hay sửa đổi các tập tin cấu hình hệ thống."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "危害性物質限制指令(RoHS)，是由美國所制定的一項環保指令，規範工作電壓小於 1000VAC 或 1500VDC 的電子產品之材料，不得使用鉛、汞、鎘等項化學物質",
+        "textVi": "Chỉ thị Hạn chế các Chất Nguy hiểm (RoHS) là một chỉ thị về môi trường do Hoa Kỳ xây dựng. Nó quy định vật liệu của các sản phẩm điện tử có điện áp hoạt động dưới 1000VAC hoặc 1500VDC. Không được phép sử dụng các chất hóa học như chì, thủy ngân, cadmium."
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 危害性物質限制指令(RoHS)，是由美國所制定的一項環保指令，規範工作電壓小於 1000VAC 或 1500VDC 的電子產品之材料，不得使用鉛、汞、鎘等項化學物質",
+    "questionVi": "Về cách mô tả “thông tin bảo vệ môi trường”, câu nào sau đây sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 危害性物質限制指令(RoHS)，是由美國所制定的一項環保指令，規範工作電壓小於 1000VAC 或 1500VDC 的電子產品之材料，不得使用鉛、汞、鎘等項化學物質 (Chỉ thị Hạn chế các Chất Nguy hiểm (RoHS) là một chỉ thị về môi trường do Hoa Kỳ xây dựng. Nó quy định vật liệu của các sản phẩm điện tử có điện áp hoạt động dưới 1000VAC hoặc 1500VDC. Không được phép sử dụng các chất hóa học như chì, thủy ngân, cadmium.)"
+  },
+  {
+    "id": "sec4_54",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 54,
+    "type": "single",
+    "question": "有關「間諜軟體」的特性描述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "可能會監控你的電腦",
+        "textVi": "Có thể giám sát máy tính của bạn"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "時常偽裝成合法的郵件附加檔四處散布",
+        "textVi": "Thường được phân phối dưới dạng tệp đính kèm email hợp pháp"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可能會竊取電腦裡的資料",
+        "textVi": "Có thể lấy cắp dữ liệu từ máy tính của bạn"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "必須經過你的同意才能安裝",
+        "textVi": "Việc cài đặt cần có sự đồng ý của bạn"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 必須經過你的同意才能安裝",
+    "questionVi": "Về mô tả đặc điểm của \"phần mềm gián điệp\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 必須經過你的同意才能安裝 (Việc cài đặt cần có sự đồng ý của bạn)"
+  },
+  {
+    "id": "sec4_55",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 55,
+    "type": "single",
+    "question": "在啟用 SSL 安全機制的安全認證網站上進行交易，下列敘述何者是可確保交易安全的？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "在交易過程中所傳輸的資料都是被加密的",
+        "textVi": "Tất cả dữ liệu được truyền trong quá trình giao dịch đều được mã hóa"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "該網站不會將個人資料外流",
+        "textVi": "Trang web này không tiết lộ dữ liệu cá nhân"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "該網站的商品價格一定比市價便宜",
+        "textVi": "Giá hàng hóa trên website này phải rẻ hơn giá thị trường"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "該網站不會被駭客入侵",
+        "textVi": "Trang web này không thể bị hack"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 在交易過程中所傳輸的資料都是被加密的",
+    "questionVi": "Khi thực hiện giao dịch trên trang web chứng nhận an toàn có bật bảo mật SSL, câu nào sau đây có thể đảm bảo an ninh giao dịch?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 在交易過程中所傳輸的資料都是被加密的 (Tất cả dữ liệu được truyền trong quá trình giao dịch đều được mã hóa)"
+  },
+  {
+    "id": "sec4_56",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 56,
+    "type": "single",
+    "question": "下列敘述何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "跨站指令碼不但影響伺服主機，甚至會導致瀏覽者受害",
+        "textVi": "Tập lệnh chéo trang không chỉ ảnh hưởng đến máy chủ lưu trữ mà thậm chí có thể gây hại cho trình duyệt."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "SQL injection 是一種攻擊網站資料庫的手法",
+        "textVi": "SQL SQL là phương pháp tấn công cơ sở dữ liệu website"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "跨目錄存取是因為程式撰寫不良",
+        "textVi": "Truy cập chéo thư mục là do chương trình được viết kém"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "存放網頁應用程式的系統安裝最新系統修補程式後，便不會存有弱點",
+        "textVi": "Các hệ thống lưu trữ ứng dụng web sẽ không dễ bị tổn thương nếu chúng được cài đặt các bản vá hệ thống mới nhất"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 存放網頁應用程式的系統安裝最新系統修補程式後，便不會存有弱點",
+    "questionVi": "Phát biểu nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 存放網頁應用程式的系統安裝最新系統修補程式後，便不會存有弱點 (Các hệ thống lưu trữ ứng dụng web sẽ không dễ bị tổn thương nếu chúng được cài đặt các bản vá hệ thống mới nhất)"
+  },
+  {
+    "id": "sec4_57",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 57,
+    "type": "single",
+    "question": "下列何者不是「資訊安全」所要確保的資訊特性？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "機密性（Confidentiality）",
+        "textVi": "Bảo mật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "完整性（Integrity）",
+        "textVi": "Chính trực"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可用性（Availability）",
+        "textVi": "sẵn có"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "可延伸性（Scalability）",
+        "textVi": "Khả năng mở rộng"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 可延伸性（Scalability）",
+    "questionVi": "Điều nào sau đây không phải là đặc điểm thông tin mà “bảo mật thông tin” cần đảm bảo?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 可延伸性（Scalability） (Khả năng mở rộng)"
+  },
+  {
+    "id": "sec4_58",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 58,
+    "type": "single",
+    "question": "資訊安全中的「社交工程（Social Engineering）」主要是透過什麼樣弱點，來達成對資訊安全的攻擊方式？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "技術缺憾",
+        "textVi": "Thiếu sót kỹ thuật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "人性弱點",
+        "textVi": "điểm yếu của con người"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "設備故障",
+        "textVi": "Lỗi thiết bị"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "後門程式的掩護",
+        "textVi": "Nắp cửa sau"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 人性弱點",
+    "questionVi": "\"Kỹ thuật xã hội\" trong bảo mật thông tin chủ yếu sử dụng điểm yếu nào để thực hiện các cuộc tấn công vào bảo mật thông tin?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 人性弱點 (điểm yếu của con người)"
+  },
+  {
+    "id": "sec4_59",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 59,
+    "type": "single",
+    "question": "關於駭客透過電子郵件來達成「社交工程（Social Engineering）」手法的入侵，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "電子郵件中的連結，可能會導引你到詐騙集團的網頁中",
+        "textVi": "Các liên kết trong email có thể dẫn bạn đến các trang web của kẻ lừa đảo"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "駭客會使用情色或八卦主題，吸引你閱讀或下載電子郵件內容，達成對資訊安全的危害",
+        "textVi": "Tin tặc sẽ sử dụng các chủ đề khiêu dâm hoặc buôn chuyện để thu hút bạn đọc hoặc tải nội dung email, từ đó gây nguy hiểm cho bảo mật thông tin."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "接到銀行寄來的緊急通知電子郵件，最好不要直接點選上面的超連結，而是自行連結到該銀行網站進行查詢",
+        "textVi": "Khi nhận được email thông báo khẩn cấp từ ngân hàng, tốt nhất bạn không nên bấm trực tiếp vào link trên mà hãy liên kết tới website của ngân hàng để được giải đáp thắc mắc."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "只要不下載電子郵件的附檔，駭客就無法入侵你的電腦",
+        "textVi": "Chỉ cần bạn không tải file đính kèm email, hacker không thể xâm nhập vào máy tính của bạn"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 只要不下載電子郵件的附檔，駭客就無法入侵你的電腦",
+    "questionVi": "Về việc tin tặc sử dụng email để thực hiện các hành vi xâm nhập \"kỹ thuật xã hội\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 只要不下載電子郵件的附檔，駭客就無法入侵你的電腦 (Chỉ cần bạn không tải file đính kèm email, hacker không thể xâm nhập vào máy tính của bạn)"
+  },
+  {
+    "id": "sec4_60",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 60,
+    "type": "single",
+    "question": "關於「零時差攻擊（Zero-day Attack）」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "主要針對原廠來不及提出修補程式弱點程式的時間差，進行資安攻擊方式",
+        "textVi": "Mục đích chính là thực hiện các cuộc tấn công bảo mật thông tin dựa trên độ trễ thời gian khi nhà sản xuất ban đầu không có thời gian để đề xuất các bản vá cho các lỗ hổng của chương trình."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "因為是程式的漏洞，無法透過掃毒或防駭等軟體機制來確保攻擊不會發生",
+        "textVi": "Vì đây là lỗ hổng của chương trình nên không có cách nào đảm bảo rằng các cuộc tấn công sẽ không xảy ra thông qua các cơ chế phần mềm như quét virus hay chống hack."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "因為是軟體程式出現漏洞，所以使用者無法做什麼事情來防止攻擊",
+        "textVi": "Vì lỗ hổng nằm trong chương trình phần mềm nên người dùng không thể làm gì để ngăn chặn cuộc tấn công."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "使用者看到軟體官方網站或資安防治單位發布警訊，應該儘快更新版本",
+        "textVi": "Khi người dùng nhìn thấy cảnh báo do trang web chính thức của phần mềm hoặc đơn vị kiểm soát an toàn thông tin đưa ra thì nên cập nhật phiên bản càng sớm càng tốt."
+      }
+    ],
+    "answers": [
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: C】\nChi tiết: (C) 因為是軟體程式出現漏洞，所以使用者無法做什麼事情來防止攻擊",
+    "questionVi": "Về mô tả về “Cuộc tấn công Zero-day”, điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: C】\nNghĩa tiếng Việt: (C) 因為是軟體程式出現漏洞，所以使用者無法做什麼事情來防止攻擊 (Vì lỗ hổng nằm trong chương trình phần mềm nên người dùng không thể làm gì để ngăn chặn cuộc tấn công.)"
+  },
+  {
+    "id": "sec4_61",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 61,
+    "type": "single",
+    "question": "下列何者不是「智慧財產權」的適用範圍？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "作文",
+        "textVi": "thành phần"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "靈感點子",
+        "textVi": "ý tưởng truyền cảm hứng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "音樂作曲",
+        "textVi": "sáng tác âm nhạc"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "繪畫",
+        "textVi": "bức vẽ"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 靈感點子",
+    "questionVi": "Điều nào sau đây không thuộc phạm vi áp dụng “quyền sở hữu trí tuệ”?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 靈感點子 (ý tưởng truyền cảm hứng)"
+  },
+  {
+    "id": "sec4_62",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 62,
+    "type": "single",
+    "question": "繪畫大師在 95 年 7 月 30 日創作完成一幅畫，但不幸在 99 年 4 月 4 日死亡，請問這幅畫的著作財產權存續至哪一天？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "145 年 7 月 30 日",
+        "textVi": "Ngày 30 tháng 7 năm 145"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "145 年 12 月 31 日",
+        "textVi": "Ngày 31 tháng 12 năm 145"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "149 年 4 月 4 日",
+        "textVi": "Ngày 4 tháng 4 năm 149"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "149 年 12 月 31 日",
+        "textVi": "Ngày 31 tháng 12 năm 149"
+      }
+    ],
+    "answers": [
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: D】\nChi tiết: (D) 149 年 12 月 31 日",
+    "questionVi": "Bậc thầy hội họa đã hoàn thành một bức tranh vào ngày 30 tháng 7 năm 1995 nhưng không may qua đời vào ngày 4 tháng 4 năm 1999. Bản quyền của bức tranh này sẽ kéo dài bao lâu?",
+    "explanationVi": "【Đáp án đúng: D】\nNghĩa tiếng Việt: (D) 149 年 12 月 31 日 (Ngày 31 tháng 12 năm 149)"
+  },
+  {
+    "id": "sec4_63",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 63,
+    "type": "single",
+    "question": "小明代表學校參加全國青年學生網站設計大賽時，整個網站是由老師提出建議點子，由小明設計建置完成，這個網站設計的著作權是屬於誰的？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "老師",
+        "textVi": "giáo viên"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "小明",
+        "textVi": "Tiểu Minh"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "學校",
+        "textVi": "Trường học"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "老師與小明共享",
+        "textVi": "Cô giáo chia sẻ với Tiểu Minh"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 小明",
+    "questionVi": "Khi Xiao Ming đại diện cho trường tham gia Cuộc thi thiết kế trang web dành cho sinh viên thanh niên quốc gia, toàn bộ trang web được thiết kế và xây dựng bởi các giáo viên đề xuất ý tưởng. Ai sở hữu bản quyền thiết kế trang web này?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 小明 (Tiểu Minh)"
+  },
+  {
+    "id": "sec4_64",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 64,
+    "type": "single",
+    "question": "關於「P2P（Peer to Peer）」之敘述，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "Skype 是 P2P 的軟體工具之一",
+        "textVi": "Skype là một trong những công cụ phần mềm P2P"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "P2P 檔案分享軟體是非法的軟體",
+        "textVi": "Phần mềm chia sẻ file P2P là phần mềm bất hợp pháp"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "P2P 採取用戶與用戶的通訊模式，可以多點連線快速下載",
+        "textVi": "P2P áp dụng chế độ giao tiếp giữa người dùng với người dùng, cho phép tải xuống nhanh chóng thông qua nhiều kết nối."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "P2P 檔案分享軟體可能因為本身的漏洞，成為駭客攻擊入侵的工具",
+        "textVi": "Phần mềm chia sẻ file P2P có thể trở thành công cụ để hacker tấn công do có những lỗ hổng riêng."
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) P2P 檔案分享軟體是非法的軟體",
+    "questionVi": "Về mô tả về \"P2P (Peer to Peer)\", điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) P2P 檔案分享軟體是非法的軟體 (Phần mềm chia sẻ file P2P là phần mềm bất hợp pháp)"
+  },
+  {
+    "id": "sec4_65",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 65,
+    "type": "single",
+    "question": "關於「保護個人資料」的行為，下列何者錯誤？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "透過手機或電話，未確認來電者身分，即給予個人身分證字號",
+        "textVi": "Bằng điện thoại di động hoặc điện thoại, không xác nhận danh tính người gọi, cung cấp số CMND cá nhân"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "確認網路上的消費網站是可以信任的，才可以留下個人資料",
+        "textVi": "Đảm bảo trang web của người tiêu dùng trên Internet là đáng tin cậy trước khi để lại thông tin cá nhân"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "個人證件影本應註明僅限定特定用途使用",
+        "textVi": "Bản sao các tài liệu cá nhân phải chỉ ra rằng chúng chỉ có thể được sử dụng cho các mục đích cụ thể."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "不委託他人代辦貸款或信用卡",
+        "textVi": "Không ủy thác cho người khác vay tiền, làm thẻ tín dụng"
+      }
+    ],
+    "answers": [
+      "1"
+    ],
+    "explanation": "【Đáp án đúng: A】\nChi tiết: (A) 透過手機或電話，未確認來電者身分，即給予個人身分證字號",
+    "questionVi": "Về hành vi “bảo vệ dữ liệu cá nhân”, điều nào sau đây là sai?",
+    "explanationVi": "【Đáp án đúng: A】\nNghĩa tiếng Việt: (A) 透過手機或電話，未確認來電者身分，即給予個人身分證字號 (Bằng điện thoại di động hoặc điện thoại, không xác nhận danh tính người gọi, cung cấp số CMND cá nhân)"
+  },
+  {
+    "id": "sec4_66",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 66,
+    "type": "single",
+    "question": "對於在路邊接受市場行銷單位訪談所留下的個人資料，下列受訪者的哪個行為是不正確的？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "可以限制該公司使用資料的範圍",
+        "textVi": "Có thể giới hạn phạm vi sử dụng dữ liệu của công ty"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "不能要求該公司影印或提供複製本",
+        "textVi": "Công ty không thể được yêu cầu sao chụp hoặc cung cấp bản sao"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可以要求刪除在該公司資料庫中的資料",
+        "textVi": "Có thể yêu cầu xóa thông tin trong cơ sở dữ liệu của công ty"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "可以要求瀏覽或更正存在該公司資料庫中的個人資料",
+        "textVi": "Có thể yêu cầu xem hoặc sửa dữ liệu cá nhân được lưu trữ trong cơ sở dữ liệu của công ty"
+      }
+    ],
+    "answers": [
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: B】\nChi tiết: (B) 不能要求該公司影印或提供複製本",
+    "questionVi": "Hành vi nào sau đây của người được phỏng vấn là không đúng đối với thông tin cá nhân bị để lại trong cuộc phỏng vấn ven đường với đơn vị tiếp thị?",
+    "explanationVi": "【Đáp án đúng: B】\nNghĩa tiếng Việt: (B) 不能要求該公司影印或提供複製本 (Công ty không thể được yêu cầu sao chụp hoặc cung cấp bản sao)"
+  },
+  {
+    "id": "sec4_67",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 67,
+    "type": "multiple",
+    "question": "資訊安全的目的在於維護資訊的哪些特性？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "保密性（Confidentiality）",
+        "textVi": "Bảo mật"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "完整性（Intigrity）",
+        "textVi": "Chính trực"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "可用性（Availability）",
+        "textVi": "sẵn có"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "可讀性（Readability）",
+        "textVi": "Khả năng đọc"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 保密性（Confidentiality） ; (B) 完整性（Intigrity） ; (C) 可用性（Availability）",
+    "questionVi": "Mục đích của bảo mật thông tin là gì?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 保密性（Confidentiality） (Bảo mật); (B) 完整性（Intigrity） (Chính trực); (C) 可用性（Availability） (sẵn có)"
+  },
+  {
+    "id": "sec4_68",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 68,
+    "type": "multiple",
+    "question": "資訊安全威脅的種類繁多，但其攻擊目的可以歸類成哪幾種？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "以侵入為目的",
+        "textVi": "nhằm mục đích xâm nhập"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "以竄改或否認為目的",
+        "textVi": "Với mục đích giả mạo hoặc phủ nhận"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "以阻斷服務為目的",
+        "textVi": "Với mục đích chặn dịch vụ"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "以獲得歸屬感為目的",
+        "textVi": "Để có được cảm giác thân thuộc"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 以侵入為目的 ; (B) 以竄改或否認為目的 ; (C) 以阻斷服務為目的",
+    "questionVi": "Có rất nhiều loại mối đe dọa bảo mật thông tin, nhưng chúng có thể được phân loại thành những loại mục đích tấn công nào?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 以侵入為目的 (nhằm mục đích xâm nhập); (B) 以竄改或否認為目的 (Với mục đích giả mạo hoặc phủ nhận); (C) 以阻斷服務為目的 (Với mục đích chặn dịch vụ)"
+  },
+  {
+    "id": "sec4_69",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 69,
+    "type": "multiple",
+    "question": "下列何者為資料隱碼攻擊（SQL Injection）的防禦方法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "對字串過濾並限制長度",
+        "textVi": "Lọc chuỗi và giới hạn độ dài"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "加強資料庫權限管理，不以系統管理員帳號連結資料庫",
+        "textVi": "Tăng cường quản lý quyền cơ sở dữ liệu và không sử dụng tài khoản quản trị viên hệ thống để kết nối với cơ sở dữ liệu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "對使用者隱藏資料庫管理系統回傳的錯誤訊息，以免攻擊者獲得有用資訊",
+        "textVi": "Ẩn các thông báo lỗi do hệ thống quản lý cơ sở dữ liệu trả về từ người dùng để ngăn kẻ tấn công lấy được thông tin hữu ích"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "不要在程式碼中標示註解",
+        "textVi": "Đừng đánh dấu nhận xét trong mã của bạn"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 對字串過濾並限制長度 ; (B) 加強資料庫權限管理，不以系統管理員帳號連結資料庫 ; (C) 對使用者隱藏資料庫管理系統回傳的錯誤訊息，以免攻擊者獲得有用資訊",
+    "questionVi": "Phương pháp nào sau đây là phương pháp phòng vệ chống lại cuộc tấn công xâm nhập dữ liệu (SQL Insert)?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 對字串過濾並限制長度 (Lọc chuỗi và giới hạn độ dài); (B) 加強資料庫權限管理，不以系統管理員帳號連結資料庫 (Tăng cường quản lý quyền cơ sở dữ liệu và không sử dụng tài khoản quản trị viên hệ thống để kết nối với cơ sở dữ liệu); (C) 對使用者隱藏資料庫管理系統回傳的錯誤訊息，以免攻擊者獲得有用資訊 (Ẩn các thông báo lỗi do hệ thống quản lý cơ sở dữ liệu trả về từ người dùng để ngăn kẻ tấn công lấy được thông tin hữu ích)"
+  },
+  {
+    "id": "sec4_70",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 70,
+    "type": "multiple",
+    "question": "下列何者為通關密碼的破解方法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "窮舉攻擊（Brute-Force Attack）",
+        "textVi": "Tấn công vũ phu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "字典攻擊（Dictionary Attack）",
+        "textVi": "Tấn công từ điển"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "彩虹表攻擊（Rainbow Table Attack）",
+        "textVi": "Tấn công bàn cầu vồng"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "RGB 攻擊（RGB Attack）",
+        "textVi": "Tấn công RGB"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 窮舉攻擊（Brute-Force Attack） ; (B) 字典攻擊（Dictionary Attack） ; (C) 彩虹表攻擊（Rainbow Table Attack）",
+    "questionVi": "Phương pháp nào sau đây là phương pháp để bẻ khóa mật khẩu?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 窮舉攻擊（Brute-Force Attack） (Tấn công vũ phu); (B) 字典攻擊（Dictionary Attack） (Tấn công từ điển); (C) 彩虹表攻擊（Rainbow Table Attack） (Tấn công bàn cầu vồng)"
+  },
+  {
+    "id": "sec4_71",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 71,
+    "type": "multiple",
+    "question": "依據防火牆過濾規則，下列何者為正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "拒絕所有規則之外的封包",
+        "textVi": "Từ chối tất cả các gói ngoài quy tắc"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "允許外部與防火牆連結",
+        "textVi": "Cho phép kết nối bên ngoài và tường lửa"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "允許存取 HTTP Server",
+        "textVi": "Cho phép truy cập vào Máy chủ HTTP"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "拒絕存取 SQL Server",
+        "textVi": "Bị từ chối truy cập vào SQL Server"
+      }
+    ],
+    "answers": [
+      "1",
+      "3",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, C, D】\nChi tiết: (A) 拒絕所有規則之外的封包 ; (C) 允許存取 HTTP Server ; (D) 拒絕存取 SQL Server",
+    "questionVi": "Dựa trên các quy tắc lọc tường lửa, điều nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: A, C, D】\nNghĩa tiếng Việt: (A) 拒絕所有規則之外的封包 (Từ chối tất cả các gói ngoài quy tắc); (C) 允許存取 HTTP Server (Cho phép truy cập vào Máy chủ HTTP); (D) 拒絕存取 SQL Server (Bị từ chối truy cập vào SQL Server)"
+  },
+  {
+    "id": "sec4_72",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 72,
+    "type": "multiple",
+    "question": "下列何者為入侵偵測與防禦系統（IDPS）提供之安全能力？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "識別可能的安全威脅",
+        "textVi": "Xác định các mối đe dọa bảo mật có thể xảy ra"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "記錄安全威脅相關資訊",
+        "textVi": "Ghi lại thông tin liên quan đến các mối đe dọa bảo mật"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "防禦安全威脅",
+        "textVi": "Bảo vệ chống lại các mối đe dọa an ninh"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "將安全威脅通報予安全管理人員",
+        "textVi": "Thông báo các mối đe dọa an ninh cho nhân viên quản lý an ninh"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C, D】\nChi tiết: (A) 識別可能的安全威脅 ; (B) 記錄安全威脅相關資訊 ; (C) 防禦安全威脅 ; (D) 將安全威脅通報予安全管理人員",
+    "questionVi": "Khả năng bảo mật nào sau đây được cung cấp bởi hệ thống phát hiện và ngăn chặn xâm nhập (IDPS)?",
+    "explanationVi": "【Đáp án đúng: A, B, C, D】\nNghĩa tiếng Việt: (A) 識別可能的安全威脅 (Xác định các mối đe dọa bảo mật có thể xảy ra); (B) 記錄安全威脅相關資訊 (Ghi lại thông tin liên quan đến các mối đe dọa bảo mật); (C) 防禦安全威脅 (Bảo vệ chống lại các mối đe dọa an ninh); (D) 將安全威脅通報予安全管理人員 (Thông báo các mối đe dọa an ninh cho nhân viên quản lý an ninh)"
+  },
+  {
+    "id": "sec4_73",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 73,
+    "type": "multiple",
+    "question": "下列何種磁碟陣列（RAID）有冗餘（Redundancy）功能？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "RAID 一定會有冗餘",
+        "textVi": "RAID phải có dự phòng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "RAID 0",
+        "textVi": "RAID 0"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "RAID 1",
+        "textVi": "RAID 1"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "RAID 10",
+        "textVi": "RAID 10"
+      }
+    ],
+    "answers": [
+      "3",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: C, D】\nChi tiết: (C) RAID 1 ; (D) RAID 10",
+    "questionVi": "Mảng đĩa (RAID) nào sau đây có chức năng dự phòng?",
+    "explanationVi": "【Đáp án đúng: C, D】\nNghĩa tiếng Việt: (C) RAID 1 (RAID 1); (D) RAID 10 (RAID 10)"
+  },
+  {
+    "id": "sec4_74",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 74,
+    "type": "multiple",
+    "question": "下列哪些身分認證方法以「所具之形（Something You Are）」為基礎？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "智慧卡",
+        "textVi": "thẻ thông minh"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "指紋比對",
+        "textVi": "So sánh dấu vân tay"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "視網膜比對",
+        "textVi": "so sánh võng mạc"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "通關密碼",
+        "textVi": "Mật khẩu"
+      }
+    ],
+    "answers": [
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: B, C】\nChi tiết: (B) 指紋比對 ; (C) 視網膜比對",
+    "questionVi": "Phương thức xác thực nào sau đây dựa trên Something You Are?",
+    "explanationVi": "【Đáp án đúng: B, C】\nNghĩa tiếng Việt: (B) 指紋比對 (So sánh dấu vân tay); (C) 視網膜比對 (so sánh võng mạc)"
+  },
+  {
+    "id": "sec4_75",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 75,
+    "type": "multiple",
+    "question": "組織內部的區域網路切割為數段虛擬區域網路（VLAN），可得到哪些好處？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "提高網路效能",
+        "textVi": "Cải thiện hiệu suất mạng"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "免用防火牆",
+        "textVi": "Tường lửa miễn phí"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "強化資訊安全管理",
+        "textVi": "Tăng cường quản lý an ninh thông tin"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "免用防毒軟體",
+        "textVi": "Không cần sử dụng phần mềm diệt virus"
+      }
+    ],
+    "answers": [
+      "1",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, C】\nChi tiết: (A) 提高網路效能 ; (C) 強化資訊安全管理",
+    "questionVi": "Những lợi ích nào có thể đạt được bằng cách chia mạng cục bộ trong một tổ chức thành nhiều mạng cục bộ ảo (VLAN)?",
+    "explanationVi": "【Đáp án đúng: A, C】\nNghĩa tiếng Việt: (A) 提高網路效能 (Cải thiện hiệu suất mạng); (C) 強化資訊安全管理 (Tăng cường quản lý an ninh thông tin)"
+  },
+  {
+    "id": "sec4_76",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 76,
+    "type": "multiple",
+    "question": "智慧財產權包括哪些項目？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "商標專用權",
+        "textVi": "Độc quyền nhãn hiệu"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "專利權",
+        "textVi": "bằng sáng chế"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "著作權",
+        "textVi": "Bản quyền"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "隱私權",
+        "textVi": "Sự riêng tư"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 商標專用權 ; (B) 專利權 ; (C) 著作權",
+    "questionVi": "Quyền sở hữu trí tuệ bao gồm những mục nào?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 商標專用權 (Độc quyền nhãn hiệu); (B) 專利權 (bằng sáng chế); (C) 著作權 (Bản quyền)"
+  },
+  {
+    "id": "sec4_77",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 77,
+    "type": "multiple",
+    "question": "下列何者為常見的中間人攻擊（Man-in-the-Middle Attack）型式？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "重放攻擊（Replay Attack）",
+        "textVi": "Phát lại cuộc tấn công"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "欺騙攻擊（Spoofing Attack）",
+        "textVi": "Tấn công giả mạo"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "後門攻擊（Backdoor Attack）",
+        "textVi": "Tấn công cửa sau"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "字典攻擊（Dictionary Attack）",
+        "textVi": "Tấn công từ điển"
+      }
+    ],
+    "answers": [
+      "1",
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: A, B】\nChi tiết: (A) 重放攻擊（Replay Attack） ; (B) 欺騙攻擊（Spoofing Attack）",
+    "questionVi": "Loại nào sau đây là loại tấn công trung gian phổ biến?",
+    "explanationVi": "【Đáp án đúng: A, B】\nNghĩa tiếng Việt: (A) 重放攻擊（Replay Attack） (Phát lại cuộc tấn công); (B) 欺騙攻擊（Spoofing Attack） (Tấn công giả mạo)"
+  },
+  {
+    "id": "sec4_78",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 78,
+    "type": "multiple",
+    "question": "下列何者為後門攻擊（Backdoor Attack）所需之後門的可能產生途徑？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "軟體開發者忘記移除的維護後門（Maintenance Hook）",
+        "textVi": "Móc bảo trì mà nhà phát triển phần mềm quên gỡ bỏ"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "攻擊者植入的後門",
+        "textVi": "Backdoor được kẻ tấn công cài đặt"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "管理人員安裝的遠端控制軟體",
+        "textVi": "Phần mềm điều khiển từ xa do quản trị viên cài đặt"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "軟體開發者打開的客廳後門",
+        "textVi": "Cửa sau phòng khách được mở bởi nhà phát triển phần mềm"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 軟體開發者忘記移除的維護後門（Maintenance Hook） ; (B) 攻擊者植入的後門 ; (C) 管理人員安裝的遠端控制軟體",
+    "questionVi": "Cách nào sau đây có thể tạo ra một cửa sau cần thiết cho một cuộc tấn công bằng cửa sau?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 軟體開發者忘記移除的維護後門（Maintenance Hook） (Móc bảo trì mà nhà phát triển phần mềm quên gỡ bỏ); (B) 攻擊者植入的後門 (Backdoor được kẻ tấn công cài đặt); (C) 管理人員安裝的遠端控制軟體 (Phần mềm điều khiển từ xa do quản trị viên cài đặt)"
+  },
+  {
+    "id": "sec4_79",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 79,
+    "type": "multiple",
+    "question": "下列哪些作為可以降低通關密碼猜測攻擊（Password Cracking）的成功率？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "設定較長之通關密碼",
+        "textVi": "Đặt mật khẩu dài hơn"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "選擇冷門的通關密碼",
+        "textVi": "Chọn mật mã không phổ biến"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "通關密碼夾雜字母與數字",
+        "textVi": "Mật khẩu bao gồm chữ cái và số"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "經常更換通關密碼",
+        "textVi": "Thay đổi mật khẩu thông quan thường xuyên"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C, D】\nChi tiết: (A) 設定較長之通關密碼 ; (B) 選擇冷門的通關密碼 ; (C) 通關密碼夾雜字母與數字 ; (D) 經常更換通關密碼",
+    "questionVi": "Hành động nào sau đây có thể làm giảm tỷ lệ thành công của các cuộc tấn công bẻ khóa mật khẩu?",
+    "explanationVi": "【Đáp án đúng: A, B, C, D】\nNghĩa tiếng Việt: (A) 設定較長之通關密碼 (Đặt mật khẩu dài hơn); (B) 選擇冷門的通關密碼 (Chọn mật mã không phổ biến); (C) 通關密碼夾雜字母與數字 (Mật khẩu bao gồm chữ cái và số); (D) 經常更換通關密碼 (Thay đổi mật khẩu thông quan thường xuyên)"
+  },
+  {
+    "id": "sec4_80",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 80,
+    "type": "multiple",
+    "question": "下列何者是入侵偵測與防禦系統（IDPS）的安全事件偵測方法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "比對惡意攻擊的特徵",
+        "textVi": "So sánh đặc điểm của các cuộc tấn công độc hại"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "分析異常的網路活動",
+        "textVi": "Phân tích hoạt động mạng bất thường"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "偵測異常的通訊協定狀態",
+        "textVi": "Phát hiện trạng thái giao thức bất thường"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "確認使用者的權限",
+        "textVi": "Xác nhận quyền của người dùng"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 比對惡意攻擊的特徵 ; (B) 分析異常的網路活動 ; (C) 偵測異常的通訊協定狀態",
+    "questionVi": "Phương pháp nào sau đây là phương pháp phát hiện sự kiện bảo mật của hệ thống phát hiện và ngăn chặn xâm nhập (IDPS)?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 比對惡意攻擊的特徵 (So sánh đặc điểm của các cuộc tấn công độc hại); (B) 分析異常的網路活動 (Phân tích hoạt động mạng bất thường); (C) 偵測異常的通訊協定狀態 (Phát hiện trạng thái giao thức bất thường)"
+  },
+  {
+    "id": "sec4_81",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 81,
+    "type": "multiple",
+    "question": "下列何者為網路安全漏洞的可能來源？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "軟體的瑕疵",
+        "textVi": "Lỗi phần mềm"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "使用者的不良使用習慣",
+        "textVi": "Thói quen sử dụng xấu của người dùng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "多種軟/硬體結合而產生的問題",
+        "textVi": "Sự cố do kết hợp nhiều phần mềm/phần cứng"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "圍牆與機房之間的距離很大",
+        "textVi": "Có một khoảng cách rất lớn giữa hàng rào và phòng máy tính"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 軟體的瑕疵 ; (B) 使用者的不良使用習慣 ; (C) 多種軟/硬體結合而產生的問題",
+    "questionVi": "Điều nào sau đây có thể là nguồn gốc của lỗ hổng bảo mật mạng?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 軟體的瑕疵 (Lỗi phần mềm); (B) 使用者的不良使用習慣 (Thói quen sử dụng xấu của người dùng); (C) 多種軟/硬體結合而產生的問題 (Sự cố do kết hợp nhiều phần mềm/phần cứng)"
+  },
+  {
+    "id": "sec4_82",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 82,
+    "type": "multiple",
+    "question": "下列何種作法可以強化網頁伺服器的安全？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "伺服器只安裝必要的功能模組",
+        "textVi": "Máy chủ chỉ cài đặt các module chức năng cần thiết"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "封鎖不良使用者的 IP",
+        "textVi": "Chặn IP của người dùng xấu"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "使用防火牆使其只能於組織內部存取",
+        "textVi": "Sử dụng tường lửa để hạn chế quyền truy cập chỉ trong tổ chức"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "組織的所有電腦均使用 AMD CPU",
+        "textVi": "Tất cả các máy tính trong tổ chức đều sử dụng CPU AMD"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 伺服器只安裝必要的功能模組 ; (B) 封鎖不良使用者的 IP ; (C) 使用防火牆使其只能於組織內部存取",
+    "questionVi": "Biện pháp nào sau đây có thể nâng cao tính bảo mật của máy chủ web?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 伺服器只安裝必要的功能模組 (Máy chủ chỉ cài đặt các module chức năng cần thiết); (B) 封鎖不良使用者的 IP (Chặn IP của người dùng xấu); (C) 使用防火牆使其只能於組織內部存取 (Sử dụng tường lửa để hạn chế quyền truy cập chỉ trong tổ chức)"
+  },
+  {
+    "id": "sec4_83",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 83,
+    "type": "multiple",
+    "question": "有關實體安全防禦措施之說明，下列何者正確？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "在事前，實體安全防禦措施要達到嚇阻效果，讓攻擊者知難而退",
+        "textVi": "Trước hết, các biện pháp phòng thủ an ninh vật lý phải đạt được hiệu quả răn đe và cho phép kẻ tấn công rút lui khi gặp khó khăn."
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "在事件發生中，實體安全防禦措施應能儘量拖延入侵者的行動",
+        "textVi": "Trong trường hợp xảy ra sự cố, các biện pháp phòng vệ an ninh vật lý sẽ có thể trì hoãn hành động của kẻ xâm nhập càng nhiều càng tốt."
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "在偵測到入侵事件後，實體安全防禦措施須能儘量記錄犯罪證據，以為事後追查與起訴的憑據",
+        "textVi": "Sau khi phát hiện hành vi xâm nhập, các biện pháp bảo vệ an ninh vật lý phải có khả năng ghi lại bằng chứng tội phạm càng nhiều càng tốt để cung cấp bằng chứng cho việc điều tra và truy tố tiếp theo."
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "在事件發生中，實體安全防禦措施要達到嚇阻效果，讓攻擊者知難而退",
+        "textVi": "Trong trường hợp xảy ra sự cố, các biện pháp phòng thủ an ninh vật lý phải đạt được hiệu quả răn đe và cho phép kẻ tấn công rút lui trước khi khó khăn nảy sinh."
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C】\nChi tiết: (A) 在事前，實體安全防禦措施要達到嚇阻效果，讓攻擊者知難而退 ; (B) 在事件發生中，實體安全防禦措施應能儘量拖延入侵者的行動 ; (C) 在偵測到入侵事件後，實體安全防禦措施須能儘量記錄犯罪證據，以為事後追查與起訴的憑據",
+    "questionVi": "Về các biện pháp bảo vệ an ninh vật lý, biện pháp nào sau đây là đúng?",
+    "explanationVi": "【Đáp án đúng: A, B, C】\nNghĩa tiếng Việt: (A) 在事前，實體安全防禦措施要達到嚇阻效果，讓攻擊者知難而退 (Trước hết, các biện pháp phòng thủ an ninh vật lý phải đạt được hiệu quả răn đe và cho phép kẻ tấn công rút lui khi gặp khó khăn.); (B) 在事件發生中，實體安全防禦措施應能儘量拖延入侵者的行動 (Trong trường hợp xảy ra sự cố, các biện pháp phòng vệ an ninh vật lý sẽ có thể trì hoãn hành động của kẻ xâm nhập càng nhiều càng tốt.); (C) 在偵測到入侵事件後，實體安全防禦措施須能儘量記錄犯罪證據，以為事後追查與起訴的憑據 (Sau khi phát hiện hành vi xâm nhập, các biện pháp bảo vệ an ninh vật lý phải có khả năng ghi lại bằng chứng tội phạm càng nhiều càng tốt để cung cấp bằng chứng cho việc điều tra và truy tố tiếp theo.)"
+  },
+  {
+    "id": "sec4_84",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 84,
+    "type": "multiple",
+    "question": "下列何者是資訊安全風險的可能處置方法？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "規避風險",
+        "textVi": "Tránh rủi ro"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "降低風險",
+        "textVi": "Giảm rủi ro"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "轉移風險",
+        "textVi": "rủi ro chuyển nhượng"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "接受風險",
+        "textVi": "chấp nhận rủi ro"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, B, C, D】\nChi tiết: (A) 規避風險 ; (B) 降低風險 ; (C) 轉移風險 ; (D) 接受風險",
+    "questionVi": "Điều nào sau đây có thể là biện pháp xử lý rủi ro bảo mật thông tin?",
+    "explanationVi": "【Đáp án đúng: A, B, C, D】\nNghĩa tiếng Việt: (A) 規避風險 (Tránh rủi ro); (B) 降低風險 (Giảm rủi ro); (C) 轉移風險 (rủi ro chuyển nhượng); (D) 接受風險 (chấp nhận rủi ro)"
+  },
+  {
+    "id": "sec4_85",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 85,
+    "type": "multiple",
+    "question": "下列何者包含於資訊安全管理應該兼顧的 3 個 P 之中？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "People",
+        "textVi": "People"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "Process",
+        "textVi": "Process"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "Price",
+        "textVi": "Price"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "Place",
+        "textVi": "Place"
+      }
+    ],
+    "answers": [
+      "1",
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: A, B】\nChi tiết: (A) People ; (B) Process",
+    "questionVi": "Điều nào sau đây nằm trong 3P mà quản lý bảo mật thông tin nên giải quyết?",
+    "explanationVi": "【Đáp án đúng: A, B】\nNghĩa tiếng Việt: (A) People (People); (B) Process (Process)"
+  },
+  {
+    "id": "sec4_86",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 86,
+    "type": "multiple",
+    "question": "企業的防火牆通常應該拒絕下列哪些封包？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "外部進入的 telnet 封包",
+        "textVi": "Các gói telnet đến bên ngoài"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "外部進入但位址標示為內部的封包",
+        "textVi": "Các gói đến từ bên ngoài nhưng có địa chỉ bên trong"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "外部進入的 HTTP 封包",
+        "textVi": "Các gói HTTP đến bên ngoài"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "外部進入且目的位址是防火牆的封包",
+        "textVi": "Các gói đến bên ngoài có địa chỉ đích là tường lửa"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, B, D】\nChi tiết: (A) 外部進入的 telnet 封包 ; (B) 外部進入但位址標示為內部的封包 ; (D) 外部進入且目的位址是防火牆的封包",
+    "questionVi": "Tường lửa của doanh nghiệp thường từ chối gói nào sau đây?",
+    "explanationVi": "【Đáp án đúng: A, B, D】\nNghĩa tiếng Việt: (A) 外部進入的 telnet 封包 (Các gói telnet đến bên ngoài); (B) 外部進入但位址標示為內部的封包 (Các gói đến từ bên ngoài nhưng có địa chỉ bên trong); (D) 外部進入且目的位址是防火牆的封包 (Các gói đến bên ngoài có địa chỉ đích là tường lửa)"
+  },
+  {
+    "id": "sec4_87",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 87,
+    "type": "multiple",
+    "question": "下列哪些是發生電腦系統記憶體滲漏（Memory Leak）的可能肇因？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "作業系統有錯誤",
+        "textVi": "Có lỗi trong hệ điều hành"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "應用程式有錯誤",
+        "textVi": "Có lỗi trong ứng dụng"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "網路卡故障",
+        "textVi": "Lỗi card mạng"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "驅動程式有錯誤",
+        "textVi": "Lỗi trình điều khiển"
+      }
+    ],
+    "answers": [
+      "1",
+      "2",
+      "4"
+    ],
+    "explanation": "【Đáp án đúng: A, B, D】\nChi tiết: (A) 作業系統有錯誤 ; (B) 應用程式有錯誤 ; (D) 驅動程式有錯誤",
+    "questionVi": "Nguyên nhân nào sau đây có thể là nguyên nhân gây rò rỉ bộ nhớ hệ thống máy tính (Memory Leak)?",
+    "explanationVi": "【Đáp án đúng: A, B, D】\nNghĩa tiếng Việt: (A) 作業系統有錯誤 (Có lỗi trong hệ điều hành); (B) 應用程式有錯誤 (Có lỗi trong ứng dụng); (D) 驅動程式有錯誤 (Lỗi trình điều khiển)"
+  },
+  {
+    "id": "sec4_88",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 88,
+    "type": "multiple",
+    "question": "減少電腦系統發生記憶體滲漏（Memory Leak）情況的方法有哪些？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "使用垃圾收集（Garbage Collection）機制",
+        "textVi": "Sử dụng cơ chế thu gom rác (Garbage Collection)"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "不要使用無線網路",
+        "textVi": "Không sử dụng mạng không dây"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "更謹慎地設計程式，釋放不再需要的記憶體",
+        "textVi": "Thiết kế chương trình cẩn thận hơn để giải phóng bộ nhớ không còn cần thiết"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "使用封包過濾型防火牆",
+        "textVi": "Sử dụng tường lửa lọc gói"
+      }
+    ],
+    "answers": [
+      "1",
+      "3"
+    ],
+    "explanation": "【Đáp án đúng: A, C】\nChi tiết: (A) 使用垃圾收集（Garbage Collection）機制 ; (C) 更謹慎地設計程式，釋放不再需要的記憶體",
+    "questionVi": "Các phương pháp để giảm rò rỉ bộ nhớ trong hệ thống máy tính là gì?",
+    "explanationVi": "【Đáp án đúng: A, C】\nNghĩa tiếng Việt: (A) 使用垃圾收集（Garbage Collection）機制 (Sử dụng cơ chế thu gom rác (Garbage Collection)); (C) 更謹慎地設計程式，釋放不再需要的記憶體 (Thiết kế chương trình cẩn thận hơn để giải phóng bộ nhớ không còn cần thiết)"
+  },
+  {
+    "id": "sec4_89",
+    "sectionId": "sec4",
+    "sectionName": "工作項目 04：資訊安全",
+    "number": 89,
+    "type": "multiple",
+    "question": "若以瀏覽器瀏覽網站，發現只能以 IP 連線，無法以 Domain Name 連線，經判斷是 DNS 伺服器的負載太重，其可能遭受下列哪些攻擊？",
+    "options": [
+      {
+        "id": "1",
+        "label": "A",
+        "text": "DoS（Denial of Service）",
+        "textVi": "DoS (Từ chối dịch vụ)"
+      },
+      {
+        "id": "2",
+        "label": "B",
+        "text": "DNSFlooding",
+        "textVi": "DNSFlooding"
+      },
+      {
+        "id": "3",
+        "label": "C",
+        "text": "XSS（Cross-Site Scripting）",
+        "textVi": "XSS (Kịch bản chéo trang)"
+      },
+      {
+        "id": "4",
+        "label": "D",
+        "text": "CSRF（Cross-Site Request Forgery）",
+        "textVi": "CSRF (Giả mạo yêu cầu trên nhiều trang web)"
+      }
+    ],
+    "answers": [
+      "1",
+      "2"
+    ],
+    "explanation": "【Đáp án đúng: A, B】\nChi tiết: (A) DoS（Denial of Service） ; (B) DNSFlooding",
+    "questionVi": "Nếu bạn sử dụng trình duyệt để duyệt một trang web và thấy chỉ kết nối được qua IP chứ không thể kết nối được Domain Name thì đánh giá DNS server đang bị quá tải. Nó có thể phải chịu những cuộc tấn công nào sau đây?",
+    "explanationVi": "【Đáp án đúng: A, B】\nNghĩa tiếng Việt: (A) DoS（Denial of Service） (DoS (Từ chối dịch vụ)); (B) DNSFlooding (DNSFlooding)"
+  }
+]
