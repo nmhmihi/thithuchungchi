@@ -1,29 +1,25 @@
 import React from 'react';
-import { Star, Check, X, HelpCircle, CheckCircle2, AlertCircle } from 'lucide-react';
+import { Check, X, HelpCircle, CheckCircle2, AlertCircle } from 'lucide-react';
 import { Question } from '../types';
 
 interface QuestionCardProps {
   question: Question;
   index: number;
   selectedOptions: string[];
-  isBookmarked: boolean;
   isSubmitted: boolean;
   instantFeedback: boolean;
   showTranslation?: boolean;
   onSelectOption: (optionId: string) => void;
-  onToggleBookmark: () => void;
 }
 
 export const QuestionCard: React.FC<QuestionCardProps> = ({
   question,
   index,
   selectedOptions,
-  isBookmarked,
   isSubmitted,
   instantFeedback,
   showTranslation = true,
   onSelectOption,
-  onToggleBookmark,
 }) => {
   const isMulti = question.type === 'multiple';
   const showAnswers = isSubmitted || (instantFeedback && selectedOptions.length > 0);
@@ -96,19 +92,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             </span>
           )}
         </div>
-
-        {/* Bookmark star button */}
-        <button
-          onClick={onToggleBookmark}
-          title={isBookmarked ? 'Bỏ đánh dấu câu này' : 'Đánh dấu câu hỏi cần xem lại'}
-          className={`p-1.5 rounded-lg border transition active:scale-90 cursor-pointer ${
-            isBookmarked
-              ? 'bg-amber-50 border-amber-300 text-amber-500 hover:bg-amber-100'
-              : 'bg-slate-50 border-slate-200 text-slate-400 hover:text-slate-600 hover:bg-slate-100'
-          }`}
-        >
-          <Star className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
-        </button>
       </div>
 
       {/* Question Content */}

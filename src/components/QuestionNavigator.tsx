@@ -1,11 +1,10 @@
 import React from 'react';
-import { CheckCircle, AlertCircle, HelpCircle, Star, Hash } from 'lucide-react';
+import { CheckCircle, AlertCircle, HelpCircle, Hash } from 'lucide-react';
 import { Question } from '../types';
 
 interface QuestionNavigatorProps {
   questions: Question[];
   userAnswers: Record<string, string[]>;
-  bookmarks: Record<string, boolean>;
   isSubmitted: boolean;
   onScrollToQuestion: (qId: string) => void;
 }
@@ -13,7 +12,6 @@ interface QuestionNavigatorProps {
 export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
   questions,
   userAnswers,
-  bookmarks,
   isSubmitted,
   onScrollToQuestion,
 }) => {
@@ -96,7 +94,6 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
               {questions.map((q, idx) => {
                 if (q.type !== 'single') return null;
                 const isAnswered = (userAnswers[q.id] || []).length > 0;
-                const isBookmarked = !!bookmarks[q.id];
 
                 let btnClass = 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100';
 
@@ -126,9 +123,6 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
                     title={`Câu ${idx + 1}: [單選] ${q.sectionName}`}
                   >
                     <span>{idx + 1}</span>
-                    {isBookmarked && (
-                      <span className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-amber-400 rounded-full border border-white" />
-                    )}
                   </button>
                 );
               })}
@@ -149,7 +143,6 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
               {questions.map((q, idx) => {
                 if (q.type !== 'multiple') return null;
                 const isAnswered = (userAnswers[q.id] || []).length > 0;
-                const isBookmarked = !!bookmarks[q.id];
 
                 let btnClass = 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100';
 
@@ -179,9 +172,6 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
                     title={`Câu ${idx + 1}: [複選] ${q.sectionName}`}
                   >
                     <span>{idx + 1}</span>
-                    {isBookmarked && (
-                      <span className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-amber-400 rounded-full border border-white" />
-                    )}
                   </button>
                 );
               })}

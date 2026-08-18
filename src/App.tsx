@@ -5,51 +5,27 @@ import { FilterBar } from './components/FilterBar';
 import { QuestionCard } from './components/QuestionCard';
 import { QuestionNavigator } from './components/QuestionNavigator';
 import { ResultModal } from './components/ResultModal';
-import { OfflineDownloadModal } from './components/OfflineDownloadModal';
 import {
   ALL_QUESTIONS,
-  SECTION_1_QUESTIONS,
-  SECTION_2_QUESTIONS,
-  SECTION_3_QUESTIONS,
-  SECTION_4_QUESTIONS,
-  SECTIONS,
   generateMockExam,
   sortQuestionsByType,
 } from './data';
 import { AppMode, Question, QuestionType } from './types';
-import { Layers, RotateCcw, Award, CheckCircle2, ChevronUp, AlertTriangle, Shuffle, BarChart2, Check, X } from 'lucide-react';
+import { Layers, RotateCcw, Award, CheckCircle2, ChevronUp, AlertTriangle, Shuffle, Check, X } from 'lucide-react';
 
 export default function App() {
-  // Mode & Section State
+  // Mode State
   const [mode, setMode] = useState<AppMode>('exam');
-  const [currentSection, setCurrentSection] = useState<'all' | 'sec1' | 'sec2' | 'sec3' | 'sec4'>('all');
 
   // Question Pool State
   const [examQuestions, setExamQuestions] = useState<Question[]>(() => generateMockExam(80));
 
   // User State
   const [userAnswers, setUserAnswers] = useState<Record<string, string[]>>({});
-  const [bookmarks, setBookmarks] = useState<Record<string, boolean>>(() => {
-    try {
-      const saved = localStorage.getItem('app_bookmarks_11800');
-      return saved ? JSON.parse(saved) : {};
-    } catch {
-      return {};
-    }
-  });
-  const [mistakes, setMistakes] = useState<Record<string, boolean>>(() => {
-    try {
-      const saved = localStorage.getItem('app_mistakes_11800');
-      return saved ? JSON.parse(saved) : {};
-    } catch {
-      return {};
-    }
-  });
 
   // Filters State
   const [searchQuery, setSearchQuery] = useState('');
-  const [typeFilter, setTypeFilter] = useState<'all' | QuestionType>('all');
-  const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'bookmarked' | 'wrong' | 'correct'>('all');
+  const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'wrong' | 'correct'>('all');
   const [instantFeedback, setInstantFeedback] = useState(false);
   const [showTranslation, setShowTranslation] = useState(() => {
     try {
@@ -68,26 +44,7 @@ export default function App() {
 
   // Modals
   const [showResultModal, setShowResultModal] = useState(false);
-  const [showDownloadModal, setShowDownloadModal] = useState(false);
   const [showScrollTop, setShowScrollTop] = useState(false);
-
-  // Save Bookmarks to localStorage
-  useEffect(() => {
-    try {
-      localStorage.setItem('app_bookmarks_11800', JSON.stringify(bookmarks));
-    } catch (e) {
-      console.error(e);
-    }
-  }, [bookmarks]);
-
-  // Save Mistakes to localStorage
-  useEffect(() => {
-    try {
-      localStorage.setItem('app_mistakes_11800', JSON.stringify(mistakes));
-    } catch (e) {
-      console.error(e);
-    }
-  }, [mistakes]);
 
   // Timer Tick
   useEffect(() => {
@@ -141,47 +98,11 @@ export default function App() {
       setIsTimerRunning(true);
       setTimeSpentSeconds(0);
       setInstantFeedback(false);
-    } else if (newMode === 'practice') {
-      setExamQuestions(sortQuestionsByType(getQuestionsBySection(currentSection)));
-      setIsTimerRunning(false);
-      setInstantFeedback(true);
-    } else if (newMode === 'mistakes') {
-      const mistakeList = ALL_QUESTIONS.filter((q) => mistakes[q.id]);
-      setExamQuestions(sortQuestionsByType(mistakeList));
-      setIsTimerRunning(false);
-      setInstantFeedback(true);
-    } else if (newMode === 'bookmarks') {
-      const bookmarkList = ALL_QUESTIONS.filter((q) => bookmarks[q.id]);
-      setExamQuestions(sortQuestionsByType(bookmarkList));
-      setIsTimerRunning(false);
-      setInstantFeedback(true);
     } else if (newMode === 'review') {
       setExamQuestions(sortQuestionsByType(ALL_QUESTIONS));
       setIsTimerRunning(false);
       setInstantFeedback(true);
     }
-  };
-
-  const getQuestionsBySection = (secId: string) => {
-    switch (secId) {
-      case 'sec1':
-        return SECTION_1_QUESTIONS;
-      case 'sec2':
-        return SECTION_2_QUESTIONS;
-      case 'sec3':
-        return SECTION_3_QUESTIONS;
-      case 'sec4':
-        return SECTION_4_QUESTIONS;
-      default:
-        return ALL_QUESTIONS;
-    }
-  };
-
-  const handleSelectSection = (secId: 'all' | 'sec1' | 'sec2' | 'sec3' | 'sec4') => {
-    setCurrentSection(secId);
-    setExamQuestions(sortQuestionsByType(getQuestionsBySection(secId)));
-    setUserAnswers({});
-    setIsSubmitted(false);
   };
 
   const handleStartStandardMock = () => {
@@ -208,14 +129,6 @@ export default function App() {
     });
   };
 
-  // Toggle Bookmark
-  const handleToggleBookmark = (qId: string) => {
-    setBookmarks((prev) => ({
-      ...prev,
-      [qId]: !prev[qId],
-    }));
-  };
-
   // Submit Exam
   const handleSubmitExam = (auto = false) => {
     if (isSubmitted) return;
@@ -232,20 +145,6 @@ export default function App() {
 
     setIsSubmitted(true);
     setIsTimerRunning(false);
-
-    // Record mistakes
-    const newMistakes = { ...mistakes };
-    examQuestions.forEach((q) => {
-      const userAns = (userAnswers[q.id] || []).sort().join('');
-      const realAns = [...q.answers].sort().join('');
-      if (userAns !== realAns) {
-        newMistakes[q.id] = true;
-      } else {
-        delete newMistakes[q.id];
-      }
-    });
-    setMistakes(newMistakes);
-
     setShowResultModal(true);
   };
 
@@ -262,7 +161,6 @@ export default function App() {
     if (mode === 'exam') {
       setExamQuestions(generateMockExam(80));
     } else {
-      // Shuffle existing questions for practice / mistakes / review while keeping Single and Multi separated
       setExamQuestions((prev) => shufflePreservingType(prev));
     }
   };
@@ -296,22 +194,17 @@ export default function App() {
     return { correct, wrong, unanswered, total, score };
   }, [examQuestions, userAnswers]);
 
-  // Filter questions according to search, type, and status
+  // Filter questions according to search and submission status
   const filteredQuestions = useMemo(() => {
     return examQuestions.filter((q) => {
-      // Type Filter
-      if (typeFilter !== 'all' && q.type !== typeFilter) return false;
-
-      // Status Filter
+      // Status Filter (from submission result bar)
       const userAns = (userAnswers[q.id] || []).sort().join('');
       const realAns = [...q.answers].sort().join('');
       const isAnswered = userAns.length > 0;
       const isCorrect = userAns === realAns;
-      const isBookmarked = !!bookmarks[q.id];
 
       if (statusFilter === 'unanswered' && isAnswered) return false;
       if (statusFilter === 'answered' && !isAnswered) return false;
-      if (statusFilter === 'bookmarked' && !isBookmarked) return false;
       if (statusFilter === 'wrong' && (!isSubmitted || !isAnswered || isCorrect)) return false;
       if (statusFilter === 'correct' && (!isSubmitted || !isCorrect)) return false;
 
@@ -326,7 +219,7 @@ export default function App() {
 
       return true;
     });
-  }, [examQuestions, typeFilter, statusFilter, searchQuery, userAnswers, bookmarks, isSubmitted]);
+  }, [examQuestions, statusFilter, searchQuery, userAnswers, isSubmitted]);
 
   // Answered counter
   const answeredCount = useMemo(() => {
@@ -355,7 +248,6 @@ export default function App() {
         onResetTimer={() => setTimerSeconds(60 * 60)}
         onSubmitExam={() => handleSubmitExam(false)}
         onResetExam={handleResetExam}
-        onOpenDownloadModal={() => setShowDownloadModal(true)}
       />
 
       {/* Main App Container */}
@@ -363,26 +255,18 @@ export default function App() {
         {/* Mode Selector */}
         <ModeSelector
           currentMode={mode}
-          currentSection={currentSection}
-          mistakesCount={Object.keys(mistakes).length}
-          bookmarksCount={Object.keys(bookmarks).length}
           onSelectMode={handleSelectMode}
-          onSelectSection={handleSelectSection}
           onStartStandardMock={handleStartStandardMock}
         />
 
         {/* Filter Bar */}
         <FilterBar
           searchQuery={searchQuery}
-          typeFilter={typeFilter}
-          statusFilter={statusFilter}
           instantFeedback={instantFeedback}
           showTranslation={showTranslation}
           isSubmitted={isSubmitted}
           totalFiltered={filteredQuestions.length}
           onSearchChange={setSearchQuery}
-          onTypeFilterChange={setTypeFilter}
-          onStatusFilterChange={setStatusFilter}
           onToggleInstantFeedback={() => setInstantFeedback((prev) => !prev)}
           onToggleTranslation={() => {
             setShowTranslation((prev) => {
@@ -564,12 +448,10 @@ export default function App() {
                       question={q}
                       index={idx}
                       selectedOptions={userAnswers[q.id] || []}
-                      isBookmarked={!!bookmarks[q.id]}
                       isSubmitted={isSubmitted}
                       instantFeedback={instantFeedback}
                       showTranslation={showTranslation}
                       onSelectOption={(optId) => handleSelectOption(q.id, optId, q.type === 'multiple')}
-                      onToggleBookmark={() => handleToggleBookmark(q.id)}
                     />
                   </React.Fragment>
                 );
@@ -601,7 +483,6 @@ export default function App() {
             <QuestionNavigator
               questions={examQuestions}
               userAnswers={userAnswers}
-              bookmarks={bookmarks}
               isSubmitted={isSubmitted}
               onScrollToQuestion={scrollToQuestion}
             />
@@ -632,11 +513,6 @@ export default function App() {
           setShowResultModal(false);
           setStatusFilter('wrong');
         }}
-      />
-
-      <OfflineDownloadModal
-        isOpen={showDownloadModal}
-        onClose={() => setShowDownloadModal(false)}
       />
     </div>
   );

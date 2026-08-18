@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, Play, Pause, RotateCcw, CheckCircle2, Download, BookOpen, Award } from 'lucide-react';
+import { Clock, Play, Pause, RotateCcw, CheckCircle2, Award } from 'lucide-react';
 import { AppMode } from '../types';
 
 interface HeaderProps {
@@ -13,7 +13,6 @@ interface HeaderProps {
   onResetTimer: () => void;
   onSubmitExam: () => void;
   onResetExam: () => void;
-  onOpenDownloadModal: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -27,7 +26,6 @@ export const Header: React.FC<HeaderProps> = ({
   onResetTimer,
   onSubmitExam,
   onResetExam,
-  onOpenDownloadModal,
 }) => {
   const formatTime = (seconds: number) => {
     const mins = Math.floor(seconds / 60);
@@ -109,15 +107,6 @@ export const Header: React.FC<HeaderProps> = ({
               <span>Làm Lại Đề</span>
             </button>
           )}
-
-          <button
-            onClick={onOpenDownloadModal}
-            title="Tải về file HTML đơn offline"
-            className="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-medium border border-slate-700 transition active:scale-95 cursor-pointer"
-          >
-            <Download className="w-4 h-4 text-slate-300" />
-            <span className="hidden sm:inline">Tải File HTML</span>
-          </button>
         </div>
       </div>
     </header>

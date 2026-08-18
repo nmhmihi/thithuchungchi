@@ -1,18 +1,13 @@
 import React from 'react';
-import { Search, Filter, Eye, EyeOff, CheckSquare, Sparkles, Shuffle, Languages } from 'lucide-react';
-import { QuestionType } from '../types';
+import { Search, Sparkles, Shuffle, Languages } from 'lucide-react';
 
 interface FilterBarProps {
   searchQuery: string;
-  typeFilter: 'all' | QuestionType;
-  statusFilter: 'all' | 'unanswered' | 'answered' | 'bookmarked' | 'wrong' | 'correct';
   instantFeedback: boolean;
   showTranslation: boolean;
   isSubmitted: boolean;
   totalFiltered: number;
   onSearchChange: (q: string) => void;
-  onTypeFilterChange: (type: 'all' | QuestionType) => void;
-  onStatusFilterChange: (status: 'all' | 'unanswered' | 'answered' | 'bookmarked' | 'wrong' | 'correct') => void;
   onToggleInstantFeedback: () => void;
   onToggleTranslation: () => void;
   onShuffleQuestions: () => void;
@@ -20,15 +15,11 @@ interface FilterBarProps {
 
 export const FilterBar: React.FC<FilterBarProps> = ({
   searchQuery,
-  typeFilter,
-  statusFilter,
   instantFeedback,
   showTranslation,
   isSubmitted,
   totalFiltered,
   onSearchChange,
-  onTypeFilterChange,
-  onStatusFilterChange,
   onToggleInstantFeedback,
   onToggleTranslation,
   onShuffleQuestions,
@@ -55,7 +46,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
         )}
       </div>
 
-      {/* Filter controls */}
+      {/* Action controls */}
       <div className="flex items-center flex-wrap gap-2 text-sm">
         {/* Translation Toggle Button */}
         <button
@@ -80,52 +71,6 @@ export const FilterBar: React.FC<FilterBarProps> = ({
           <Shuffle className="w-3.5 h-3.5 text-blue-600" />
           <span>Xáo Ngẫu Nhiên</span>
         </button>
-
-        {/* Type Filter */}
-        <div className="flex items-center rounded-xl bg-slate-100 p-1 border border-slate-200">
-          <button
-            onClick={() => onTypeFilterChange('all')}
-            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
-              typeFilter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            Tất cả loại
-          </button>
-          <button
-            onClick={() => onTypeFilterChange('single')}
-            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
-              typeFilter === 'single' ? 'bg-white text-blue-700 shadow-xs' : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            單選 (Chọn 1)
-          </button>
-          <button
-            onClick={() => onTypeFilterChange('multiple')}
-            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
-              typeFilter === 'multiple' ? 'bg-white text-amber-700 shadow-xs' : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            複選 (Chọn nhiều)
-          </button>
-        </div>
-
-        {/* Status Filter */}
-        <select
-          value={statusFilter}
-          onChange={(e) => onStatusFilterChange(e.target.value as any)}
-          className="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer"
-        >
-          <option value="all">Tất cả trạng thái</option>
-          <option value="unanswered">Chưa trả lời</option>
-          <option value="answered">Đã trả lời</option>
-          <option value="bookmarked">Đã đánh dấu (★)</option>
-          {isSubmitted && (
-            <>
-              <option value="wrong">⚠️ Chỉ xem câu SAI</option>
-              <option value="correct">✓ Chỉ xem câu ĐÚNG</option>
-            </>
-          )}
-        </select>
 
         {/* Instant Study Toggle */}
         {!isSubmitted && (

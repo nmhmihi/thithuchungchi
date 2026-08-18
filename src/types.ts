@@ -34,7 +34,7 @@ export interface SectionInfo {
   color: string;
 }
 
-export type AppMode = 'exam' | 'practice' | 'review' | 'mistakes' | 'bookmarks';
+export type AppMode = 'exam' | 'review';
 
 export interface ExamSettings {
   mode: AppMode;
