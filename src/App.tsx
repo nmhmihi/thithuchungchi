@@ -27,6 +27,7 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'wrong' | 'correct'>('all');
   const [instantFeedback, setInstantFeedback] = useState(false);
+  const [revealAllAnswers, setRevealAllAnswers] = useState(true);
   const [showTranslation, setShowTranslation] = useState(() => {
     try {
       const saved = localStorage.getItem('app_show_translation');
@@ -98,10 +99,12 @@ export default function App() {
       setIsTimerRunning(true);
       setTimeSpentSeconds(0);
       setInstantFeedback(false);
+      setRevealAllAnswers(false);
     } else if (newMode === 'review') {
       setExamQuestions(sortQuestionsByType(ALL_QUESTIONS));
       setIsTimerRunning(false);
       setInstantFeedback(true);
+      setRevealAllAnswers(true);
     }
   };
 
@@ -266,8 +269,11 @@ export default function App() {
           showTranslation={showTranslation}
           isSubmitted={isSubmitted}
           totalFiltered={filteredQuestions.length}
+          mode={mode}
+          revealAllAnswers={revealAllAnswers}
           onSearchChange={setSearchQuery}
           onToggleInstantFeedback={() => setInstantFeedback((prev) => !prev)}
+          onToggleRevealAllAnswers={() => setRevealAllAnswers((prev) => !prev)}
           onToggleTranslation={() => {
             setShowTranslation((prev) => {
               const next = !prev;
@@ -451,6 +457,8 @@ export default function App() {
                       isSubmitted={isSubmitted}
                       instantFeedback={instantFeedback}
                       showTranslation={showTranslation}
+                      revealAnswer={mode === 'review' && revealAllAnswers}
+                      mode={mode}
                       onSelectOption={(optId) => handleSelectOption(q.id, optId, q.type === 'multiple')}
                     />
                   </React.Fragment>

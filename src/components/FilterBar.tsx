@@ -1,5 +1,6 @@
 import React from 'react';
-import { Search, Sparkles, Shuffle, Languages } from 'lucide-react';
+import { Search, Sparkles, Shuffle, Languages, Eye, EyeOff } from 'lucide-react';
+import { AppMode } from '../types';
 
 interface FilterBarProps {
   searchQuery: string;
@@ -7,10 +8,13 @@ interface FilterBarProps {
   showTranslation: boolean;
   isSubmitted: boolean;
   totalFiltered: number;
+  mode?: AppMode;
+  revealAllAnswers?: boolean;
   onSearchChange: (q: string) => void;
   onToggleInstantFeedback: () => void;
   onToggleTranslation: () => void;
   onShuffleQuestions: () => void;
+  onToggleRevealAllAnswers?: () => void;
 }
 
 export const FilterBar: React.FC<FilterBarProps> = ({
@@ -19,10 +23,13 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   showTranslation,
   isSubmitted,
   totalFiltered,
+  mode = 'exam',
+  revealAllAnswers = false,
   onSearchChange,
   onToggleInstantFeedback,
   onToggleTranslation,
   onShuffleQuestions,
+  onToggleRevealAllAnswers,
 }) => {
   return (
     <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 flex flex-wrap items-center justify-between gap-3">
@@ -48,6 +55,26 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
       {/* Action controls */}
       <div className="flex items-center flex-wrap gap-2 text-sm">
+        {/* Review Mode: Reveal All Answers Toggle */}
+        {mode === 'review' && onToggleRevealAllAnswers && (
+          <button
+            onClick={onToggleRevealAllAnswers}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${
+              revealAllAnswers
+                ? 'bg-emerald-50 border-emerald-300 text-emerald-800 font-bold shadow-xs'
+                : 'bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100'
+            }`}
+            title="Bật/Tắt hiển thị đáp án đúng và lời giải cho toàn bộ 776 câu hỏi"
+          >
+            {revealAllAnswers ? (
+              <Eye className="w-3.5 h-3.5 text-emerald-600" />
+            ) : (
+              <EyeOff className="w-3.5 h-3.5 text-slate-400" />
+            )}
+            <span>Hiển thị đáp án: {revealAllAnswers ? 'BẬT' : 'TẮT'}</span>
+          </button>
+        )}
+
         {/* Translation Toggle Button */}
         <button
           onClick={onToggleTranslation}
@@ -72,8 +99,8 @@ export const FilterBar: React.FC<FilterBarProps> = ({
           <span>Xáo Ngẫu Nhiên</span>
         </button>
 
-        {/* Instant Study Toggle */}
-        {!isSubmitted && (
+        {/* Instant Study Toggle in Exam mode */}
+        {mode === 'exam' && !isSubmitted && (
           <button
             onClick={onToggleInstantFeedback}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${
