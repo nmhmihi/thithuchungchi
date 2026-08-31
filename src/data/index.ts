@@ -64,18 +64,18 @@ export const SECTIONS: SectionInfo[] = [
 ];
 
 /**
- * Helper to sort questions strictly grouped by Work item (01 -> 02 -> 03 -> 04),
- * and within each Work item: Single Choice first, then Multiple Choice.
+ * Helper to sort questions strictly according to the official exam question bank sequence
+ * (工作項目01 -> 工作項目02 -> 工作項目03 -> 工作項目04, with original numbering and single/multi groupings).
  */
 export function sortQuestionsByWorkItem(questions: Question[]): Question[] {
-  const secOrder: Record<string, number> = { sec1: 1, sec2: 2, sec3: 3, sec4: 4 };
+  const indexMap = new Map<string, number>();
+  ALL_QUESTIONS.forEach((q, idx) => {
+    indexMap.set(q.id, idx);
+  });
   return [...questions].sort((a, b) => {
-    const secDiff = (secOrder[a.sectionId] || 0) - (secOrder[b.sectionId] || 0);
-    if (secDiff !== 0) return secDiff;
-    if (a.type !== b.type) {
-      return a.type === 'single' ? -1 : 1;
-    }
-    return a.number - b.number;
+    const idxA = indexMap.get(a.id) ?? 0;
+    const idxB = indexMap.get(b.id) ?? 0;
+    return idxA - idxB;
   });
 }
 

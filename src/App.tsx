@@ -2,7 +2,6 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { ModeSelector } from './components/ModeSelector';
 import { FilterBar } from './components/FilterBar';
 import { QuestionCard } from './components/QuestionCard';
-import { QuestionNavigator } from './components/QuestionNavigator';
 import { ResultModal } from './components/ResultModal';
 import {
   ALL_QUESTIONS,
@@ -378,21 +377,19 @@ export default function App() {
           </div>
         )}
 
-        {/* Question List & Navigator Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 items-start">
-          {/* Main Question Cards Column */}
-          <div className="lg:col-span-3 space-y-4">
-            {filteredQuestions.length === 0 ? (
-              <div className="bg-white rounded-3xl p-12 text-center border border-slate-200 shadow-xs">
-                <div className="w-16 h-16 rounded-2xl bg-slate-100 mx-auto flex items-center justify-center text-slate-400 mb-3">
-                  <Layers className="w-8 h-8" />
-                </div>
-                <h3 className="text-lg font-bold text-slate-800 mb-1">Không có câu hỏi nào phù hợp</h3>
-                <p className="text-sm text-slate-500 max-w-md mx-auto">
-                  Vui lòng điều chỉnh lại bộ lọc tìm kiếm hoặc chọn mục Work item khác.
-                </p>
+        {/* Question List */}
+        <div className="space-y-4">
+          {filteredQuestions.length === 0 ? (
+            <div className="bg-white rounded-3xl p-12 text-center border border-slate-200 shadow-xs">
+              <div className="w-16 h-16 rounded-2xl bg-slate-100 mx-auto flex items-center justify-center text-slate-400 mb-3">
+                <Layers className="w-8 h-8" />
               </div>
-            ) : (
+              <h3 className="text-lg font-bold text-slate-800 mb-1">Không có câu hỏi nào phù hợp</h3>
+              <p className="text-sm text-slate-500 max-w-md mx-auto">
+                Vui lòng điều chỉnh lại bộ lọc tìm kiếm hoặc chọn mục Work item khác.
+              </p>
+            </div>
+          ) : (
               filteredQuestions.map((q, idx) => {
                 const prevQ = idx > 0 ? filteredQuestions[idx - 1] : null;
                 const isFirstOfSection = !prevQ || prevQ.sectionId !== q.sectionId;
@@ -428,7 +425,7 @@ export default function App() {
                                 : 'bg-rose-600'
                             }`}
                           >
-                            Work item {q.sectionId === 'sec1' ? '01' : q.sectionId === 'sec2' ? '02' : q.sectionId === 'sec3' ? '03' : '04'}
+                            工作項目 {q.sectionId === 'sec1' ? '01' : q.sectionId === 'sec2' ? '02' : q.sectionId === 'sec3' ? '03' : '04'}
                           </div>
                           <div>
                             <h3 className="text-base sm:text-lg font-black tracking-tight text-slate-900">
@@ -574,18 +571,6 @@ export default function App() {
                 </button>
               </div>
             )}
-          </div>
-
-          {/* Sticky Sidebar Navigator */}
-          <div className="hidden lg:block lg:col-span-1">
-            <QuestionNavigator
-              questions={examQuestions}
-              userAnswers={userAnswers}
-              isSubmitted={isSubmitted}
-              mode={mode}
-              onScrollToQuestion={scrollToQuestion}
-            />
-          </div>
         </div>
       </div>
 
