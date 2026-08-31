@@ -1,18 +1,16 @@
 import React from 'react';
-import { Search, Sparkles, Shuffle, Languages, Eye, EyeOff } from 'lucide-react';
+import { Search, Sparkles, Shuffle, Eye, EyeOff } from 'lucide-react';
 import { AppMode } from '../types';
 
 interface FilterBarProps {
   searchQuery: string;
   instantFeedback: boolean;
-  showTranslation: boolean;
   isSubmitted: boolean;
   totalFiltered: number;
   mode?: AppMode;
   revealAllAnswers?: boolean;
   onSearchChange: (q: string) => void;
   onToggleInstantFeedback: () => void;
-  onToggleTranslation: () => void;
   onShuffleQuestions: () => void;
   onToggleRevealAllAnswers?: () => void;
 }
@@ -20,14 +18,12 @@ interface FilterBarProps {
 export const FilterBar: React.FC<FilterBarProps> = ({
   searchQuery,
   instantFeedback,
-  showTranslation,
   isSubmitted,
   totalFiltered,
   mode = 'exam',
   revealAllAnswers = false,
   onSearchChange,
   onToggleInstantFeedback,
-  onToggleTranslation,
   onShuffleQuestions,
   onToggleRevealAllAnswers,
 }) => {
@@ -74,20 +70,6 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             <span>Hiển thị đáp án: {revealAllAnswers ? 'BẬT' : 'TẮT'}</span>
           </button>
         )}
-
-        {/* Translation Toggle Button */}
-        <button
-          onClick={onToggleTranslation}
-          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${
-            showTranslation
-              ? 'bg-blue-50 border-blue-300 text-blue-700 font-bold'
-              : 'bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100'
-          }`}
-          title="Bật/Tắt hiển thị bản dịch nghĩa tiếng Việt dưới phần tiếng Trung"
-        >
-          <Languages className="w-3.5 h-3.5 text-blue-600" />
-          <span>Dịch Tiếng Việt: {showTranslation ? 'BẬT' : 'TẮT'}</span>
-        </button>
 
         {/* Shuffle Button */}
         <button

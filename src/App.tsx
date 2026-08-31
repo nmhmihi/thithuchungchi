@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { Header } from './components/Header';
 import { ModeSelector } from './components/ModeSelector';
 import { FilterBar } from './components/FilterBar';
 import { QuestionCard } from './components/QuestionCard';
@@ -8,6 +7,7 @@ import { ResultModal } from './components/ResultModal';
 import {
   ALL_QUESTIONS,
   generateMockExam,
+  sortQuestionsByWorkItem,
   sortQuestionsByType,
 } from './data';
 import { AppMode, Question, QuestionType } from './types';
@@ -16,6 +16,8 @@ import { Layers, RotateCcw, Award, CheckCircle2, ChevronUp, AlertTriangle, Shuff
 export default function App() {
   // Mode State
   const [mode, setMode] = useState<AppMode>('exam');
+  const [selectedSection, setSelectedSection] = useState<'all' | 'sec1' | 'sec2' | 'sec3' | 'sec4'>('all');
+  const [selectedType, setSelectedType] = useState<'all' | QuestionType>('all');
 
   // Question Pool State
   const [examQuestions, setExamQuestions] = useState<Question[]>(() => generateMockExam(80));
@@ -28,14 +30,6 @@ export default function App() {
   const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'wrong' | 'correct'>('all');
   const [instantFeedback, setInstantFeedback] = useState(false);
   const [revealAllAnswers, setRevealAllAnswers] = useState(true);
-  const [showTranslation, setShowTranslation] = useState(() => {
-    try {
-      const saved = localStorage.getItem('app_show_translation');
-      return saved !== null ? saved === 'true' : true;
-    } catch {
-      return true;
-    }
-  });
 
   // Exam Progress State
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -92,6 +86,7 @@ export default function App() {
     setIsSubmitted(false);
     setStatusFilter('all');
     setSearchQuery('');
+    setSelectedSection('all');
 
     if (newMode === 'exam') {
       setExamQuestions(generateMockExam(80));
@@ -100,11 +95,13 @@ export default function App() {
       setTimeSpentSeconds(0);
       setInstantFeedback(false);
       setRevealAllAnswers(false);
+      setSelectedType('all');
     } else if (newMode === 'review') {
-      setExamQuestions(sortQuestionsByType(ALL_QUESTIONS));
+      setExamQuestions(sortQuestionsByWorkItem(ALL_QUESTIONS));
       setIsTimerRunning(false);
       setInstantFeedback(true);
       setRevealAllAnswers(true);
+      setSelectedType('all');
     }
   };
 
@@ -197,9 +194,32 @@ export default function App() {
     return { correct, wrong, unanswered, total, score };
   }, [examQuestions, userAnswers]);
 
-  // Filter questions according to search and submission status
+  // Compute category / type counts for the current review section
+  const currentSectionQuestions = useMemo(() => {
+    if (selectedSection === 'all') return ALL_QUESTIONS;
+    return ALL_QUESTIONS.filter((q) => q.sectionId === selectedSection);
+  }, [selectedSection]);
+
+  const typeCounts = useMemo(() => {
+    const total = currentSectionQuestions.length;
+    const single = currentSectionQuestions.filter((q) => q.type === 'single').length;
+    const multiple = currentSectionQuestions.filter((q) => q.type === 'multiple').length;
+    return { total, single, multiple };
+  }, [currentSectionQuestions]);
+
+  // Filter questions according to search, section, type, and submission status
   const filteredQuestions = useMemo(() => {
     return examQuestions.filter((q) => {
+      // Work item filter in review mode
+      if (mode === 'review' && selectedSection !== 'all' && q.sectionId !== selectedSection) {
+        return false;
+      }
+
+      // Question type filter in review mode (Single vs Multiple choice)
+      if (mode === 'review' && selectedType !== 'all' && q.type !== selectedType) {
+        return false;
+      }
+
       // Status Filter (from submission result bar)
       const userAns = (userAnswers[q.id] || []).sort().join('');
       const realAns = [...q.answers].sort().join('');
@@ -222,7 +242,7 @@ export default function App() {
 
       return true;
     });
-  }, [examQuestions, statusFilter, searchQuery, userAnswers, isSubmitted]);
+  }, [examQuestions, mode, selectedSection, selectedType, statusFilter, searchQuery, userAnswers, isSubmitted]);
 
   // Answered counter
   const answeredCount = useMemo(() => {
@@ -239,34 +259,24 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-100 text-slate-900 flex flex-col font-sans">
-      {/* Sticky Header */}
-      <Header
-        mode={mode}
-        timerSeconds={timerSeconds}
-        isTimerRunning={isTimerRunning}
-        isSubmitted={isSubmitted}
-        answeredCount={answeredCount}
-        totalCount={examQuestions.length}
-        onToggleTimer={() => setIsTimerRunning((prev) => !prev)}
-        onResetTimer={() => setTimerSeconds(60 * 60)}
-        onSubmitExam={() => handleSubmitExam(false)}
-        onResetExam={handleResetExam}
-      />
-
       {/* Main App Container */}
       <div className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-5">
         {/* Mode Selector */}
         <ModeSelector
           currentMode={mode}
+          selectedSection={selectedSection}
+          selectedType={selectedType}
+          counts={typeCounts}
           onSelectMode={handleSelectMode}
           onStartStandardMock={handleStartStandardMock}
+          onSelectSection={setSelectedSection}
+          onSelectType={setSelectedType}
         />
 
         {/* Filter Bar */}
         <FilterBar
           searchQuery={searchQuery}
           instantFeedback={instantFeedback}
-          showTranslation={showTranslation}
           isSubmitted={isSubmitted}
           totalFiltered={filteredQuestions.length}
           mode={mode}
@@ -274,17 +284,6 @@ export default function App() {
           onSearchChange={setSearchQuery}
           onToggleInstantFeedback={() => setInstantFeedback((prev) => !prev)}
           onToggleRevealAllAnswers={() => setRevealAllAnswers((prev) => !prev)}
-          onToggleTranslation={() => {
-            setShowTranslation((prev) => {
-              const next = !prev;
-              try {
-                localStorage.setItem('app_show_translation', String(next));
-              } catch (e) {
-                console.error(e);
-              }
-              return next;
-            });
-          }}
           onShuffleQuestions={handleShuffleQuestions}
         />
 
@@ -390,15 +389,67 @@ export default function App() {
                 </div>
                 <h3 className="text-lg font-bold text-slate-800 mb-1">Không có câu hỏi nào phù hợp</h3>
                 <p className="text-sm text-slate-500 max-w-md mx-auto">
-                  Vui lòng điều chỉnh lại bộ lọc tìm kiếm hoặc chuyển sang chế độ ôn tập khác.
+                  Vui lòng điều chỉnh lại bộ lọc tìm kiếm hoặc chọn mục Work item khác.
                 </p>
               </div>
             ) : (
               filteredQuestions.map((q, idx) => {
-                const isFirstOfType = idx === 0 || filteredQuestions[idx - 1].type !== q.type;
+                const prevQ = idx > 0 ? filteredQuestions[idx - 1] : null;
+                const isFirstOfSection = !prevQ || prevQ.sectionId !== q.sectionId;
+                const isFirstOfType =
+                  mode === 'exam'
+                    ? !prevQ || prevQ.type !== q.type
+                    : !prevQ || prevQ.type !== q.type || isFirstOfSection;
+
                 return (
                   <React.Fragment key={q.id}>
-                    {isFirstOfType && (
+                    {/* Work Item Header (in Review Mode) */}
+                    {mode === 'review' && isFirstOfSection && (
+                      <div
+                        className={`rounded-2xl p-4 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 ${
+                          q.sectionId === 'sec1'
+                            ? 'bg-blue-50/90 border-blue-200 text-blue-950 mt-6 first:mt-0'
+                            : q.sectionId === 'sec2'
+                            ? 'bg-emerald-50/90 border-emerald-200 text-emerald-950 mt-6'
+                            : q.sectionId === 'sec3'
+                            ? 'bg-amber-50/90 border-amber-200 text-amber-950 mt-6'
+                            : 'bg-rose-50/90 border-rose-200 text-rose-950 mt-6'
+                        }`}
+                      >
+                        <div className="flex items-center gap-3">
+                          <div
+                            className={`px-3 py-1.5 rounded-xl font-black text-xs sm:text-sm text-white shadow-xs ${
+                              q.sectionId === 'sec1'
+                                ? 'bg-blue-600'
+                                : q.sectionId === 'sec2'
+                                ? 'bg-emerald-600'
+                                : q.sectionId === 'sec3'
+                                ? 'bg-amber-600'
+                                : 'bg-rose-600'
+                            }`}
+                          >
+                            Work item {q.sectionId === 'sec1' ? '01' : q.sectionId === 'sec2' ? '02' : q.sectionId === 'sec3' ? '03' : '04'}
+                          </div>
+                          <div>
+                            <h3 className="text-base sm:text-lg font-black tracking-tight text-slate-900">
+                              {q.sectionName}
+                            </h3>
+                            <p className="text-xs text-slate-600 mt-0.5">
+                              {q.sectionId === 'sec1' && 'Bao gồm phần cứng máy tính, CPU, bộ nhớ, cấu trúc dữ liệu, thuật toán sắp xếp, mạng OSI & TCP/IP.'}
+                              {q.sectionId === 'sec2' && 'Bao gồm Microsoft Word, Excel (hàm, công thức, lọc dữ liệu), PowerPoint, Access, Photoshop.'}
+                              {q.sectionId === 'sec3' && 'Bao gồm hệ điều hành Windows, Windows Server (AD, DNS, DHCP), Linux/Unix (lệnh, quyền tập tin, mạng).'}
+                              {q.sectionId === 'sec4' && 'Bao gồm an toàn mạng, phòng chống virus, tường lửa, mã hóa, luật sở hữu trí tuệ và bảo vệ dữ liệu.'}
+                            </p>
+                          </div>
+                        </div>
+                        <div className="text-xs font-bold px-3 py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs text-slate-700">
+                          {filteredQuestions.filter((item) => item.sectionId === q.sectionId).length} câu hỏi
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Section Header in Exam Mode */}
+                    {mode === 'exam' && isFirstOfType && (
                       <div
                         className={`rounded-2xl p-4 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 ${
                           q.type === 'single'
@@ -450,13 +501,52 @@ export default function App() {
                         </div>
                       </div>
                     )}
+
+                    {/* Single / Multi divider in Review Mode */}
+                    {mode === 'review' && isFirstOfType && (
+                      <div className="pt-2 pb-1">
+                        {q.type === 'single' ? (
+                          <div className="flex items-center gap-2">
+                            <span className="px-3 py-1 rounded-lg text-xs font-black uppercase tracking-wider bg-blue-100 text-blue-900 border border-blue-200 flex items-center gap-1.5 shadow-2xs">
+                              <span className="w-2 h-2 rounded-full bg-blue-600"></span>
+                              單選題 · CÂU HỎI CHỌN 1 ĐÁP ÁN (ĐƠN CHỌN)
+                            </span>
+                            <div className="h-px bg-slate-200 flex-1"></div>
+                          </div>
+                        ) : (
+                          <div className="bg-amber-50/90 border-2 border-amber-300 rounded-2xl p-4 sm:p-4.5 shadow-xs flex flex-wrap items-center justify-between gap-3 text-amber-950">
+                            <div className="flex items-center gap-3">
+                              <div className="w-9 h-9 rounded-xl bg-amber-500 text-white font-black text-xs flex items-center justify-center shadow-xs shrink-0">
+                                複選
+                              </div>
+                              <div>
+                                <div className="flex items-center gap-2">
+                                  <span className="text-xs font-black uppercase tracking-wider text-amber-900">
+                                    複選題 · CÂU HỎI CHỌN NHIỀU ĐÁP ÁN (PHỨC CHỌN)
+                                  </span>
+                                  <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-200/90 text-amber-950 border border-amber-300">
+                                    2 - 4 ĐÁP ÁN ĐÚNG
+                                  </span>
+                                </div>
+                                <p className="text-xs text-amber-800/90 mt-0.5 font-medium">
+                                  ⚠️ Thí sinh phải chọn đúng toàn bộ các phương án chính xác mới được tính điểm.
+                                </p>
+                              </div>
+                            </div>
+                            <span className="text-xs font-bold px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-amber-900">
+                              Phần Phức chọn
+                            </span>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
                     <QuestionCard
                       question={q}
                       index={idx}
                       selectedOptions={userAnswers[q.id] || []}
                       isSubmitted={isSubmitted}
                       instantFeedback={instantFeedback}
-                      showTranslation={showTranslation}
                       revealAnswer={mode === 'review' && revealAllAnswers}
                       mode={mode}
                       onSelectOption={(optId) => handleSelectOption(q.id, optId, q.type === 'multiple')}
@@ -492,6 +582,7 @@ export default function App() {
               questions={examQuestions}
               userAnswers={userAnswers}
               isSubmitted={isSubmitted}
+              mode={mode}
               onScrollToQuestion={scrollToQuestion}
             />
           </div>

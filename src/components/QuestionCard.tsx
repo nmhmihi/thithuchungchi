@@ -8,7 +8,6 @@ interface QuestionCardProps {
   selectedOptions: string[];
   isSubmitted: boolean;
   instantFeedback: boolean;
-  showTranslation?: boolean;
   revealAnswer?: boolean;
   mode?: AppMode;
   onSelectOption: (optionId: string) => void;
@@ -20,7 +19,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   selectedOptions,
   isSubmitted,
   instantFeedback,
-  showTranslation = true,
   revealAnswer = false,
   mode,
   onSelectOption,
@@ -135,16 +133,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
         <h3 className="text-base sm:text-lg font-bold text-slate-900 leading-relaxed tracking-tight select-text">
           {question.question}
         </h3>
-
-        {/* Vietnamese translation of question */}
-        {showTranslation && question.questionVi && (
-          <div className="p-3 rounded-xl bg-blue-50/50 border border-blue-100/80 text-sm text-slate-700 font-normal leading-relaxed flex items-start gap-2">
-            <span className="shrink-0 text-xs font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-blue-100 text-blue-800">
-              Dịch
-            </span>
-            <p className="flex-1 text-slate-800">{question.questionVi}</p>
-          </div>
-        )}
       </div>
 
       {/* Options List */}
@@ -190,15 +178,9 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                 {optLabel}
               </div>
 
-              {/* Option Text: Chinese on top, Vietnamese directly underneath */}
+              {/* Option Text: Chinese */}
               <div className="flex-1 text-sm sm:text-base leading-snug">
                 <div className="font-semibold text-slate-900">{opt.text}</div>
-                {showTranslation && opt.textVi && opt.textVi !== opt.text && (
-                  <div className="text-xs sm:text-sm text-slate-600 font-normal mt-1 flex items-center gap-1.5">
-                    <span className="text-[11px] font-bold text-slate-400">↳</span>
-                    <span>{opt.textVi}</span>
-                  </div>
-                )}
               </div>
 
               {/* Status icon in answer mode */}

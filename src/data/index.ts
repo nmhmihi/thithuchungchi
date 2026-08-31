@@ -64,6 +64,22 @@ export const SECTIONS: SectionInfo[] = [
 ];
 
 /**
+ * Helper to sort questions strictly grouped by Work item (01 -> 02 -> 03 -> 04),
+ * and within each Work item: Single Choice first, then Multiple Choice.
+ */
+export function sortQuestionsByWorkItem(questions: Question[]): Question[] {
+  const secOrder: Record<string, number> = { sec1: 1, sec2: 2, sec3: 3, sec4: 4 };
+  return [...questions].sort((a, b) => {
+    const secDiff = (secOrder[a.sectionId] || 0) - (secOrder[b.sectionId] || 0);
+    if (secDiff !== 0) return secDiff;
+    if (a.type !== b.type) {
+      return a.type === 'single' ? -1 : 1;
+    }
+    return a.number - b.number;
+  });
+}
+
+/**
  * Helper to separate questions by type: Single Choice (單選題) first, Multiple Choice (複選題) second
  */
 export function sortQuestionsByType(questions: Question[]): Question[] {
