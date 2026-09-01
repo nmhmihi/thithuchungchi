@@ -14,12 +14,12 @@ import { Layers, RotateCcw, Award, CheckCircle2, ChevronUp, AlertTriangle, Shuff
 
 export default function App() {
   // Mode State
-  const [mode, setMode] = useState<AppMode>('exam');
+  const [mode, setMode] = useState<AppMode>('review');
   const [selectedSection, setSelectedSection] = useState<'all' | 'sec1' | 'sec2' | 'sec3' | 'sec4'>('all');
   const [selectedType, setSelectedType] = useState<'all' | QuestionType>('all');
 
   // Question Pool State
-  const [examQuestions, setExamQuestions] = useState<Question[]>(() => generateMockExam(80));
+  const [examQuestions, setExamQuestions] = useState<Question[]>(() => sortQuestionsByWorkItem(ALL_QUESTIONS));
 
   // User State
   const [userAnswers, setUserAnswers] = useState<Record<string, string[]>>({});
@@ -27,13 +27,13 @@ export default function App() {
   // Filters State
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'wrong' | 'correct'>('all');
-  const [instantFeedback, setInstantFeedback] = useState(false);
+  const [instantFeedback, setInstantFeedback] = useState(true);
   const [revealAllAnswers, setRevealAllAnswers] = useState(false);
 
   // Exam Progress State
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [timerSeconds, setTimerSeconds] = useState(60 * 60); // 60 mins default
-  const [isTimerRunning, setIsTimerRunning] = useState(true);
+  const [isTimerRunning, setIsTimerRunning] = useState(false);
   const [timeSpentSeconds, setTimeSpentSeconds] = useState(0);
 
   // Modals

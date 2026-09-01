@@ -32,6 +32,18 @@ export const ModeSelector: React.FC<ModeSelectorProps> = ({
       {/* Top Mode Tabs */}
       <div className="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0 scrollbar-thin max-w-full">
         <button
+          onClick={() => onSelectMode('review')}
+          className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer shrink-0 ${
+            currentMode === 'review'
+              ? 'bg-purple-600 text-white shadow-md shadow-purple-500/20'
+              : 'bg-slate-100 hover:bg-slate-200/80 text-slate-700'
+          }`}
+        >
+          <Search className="w-4 h-4" />
+          <span>Toàn Bộ 776 Câu (Ôn Tập)</span>
+        </button>
+
+        <button
           onClick={onStartStandardMock}
           className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer shrink-0 ${
             currentMode === 'exam'
@@ -41,18 +53,6 @@ export const ModeSelector: React.FC<ModeSelectorProps> = ({
         >
           <Target className="w-4 h-4" />
           <span>Thi Thử Chuẩn (80 Câu)</span>
-        </button>
-
-        <button
-          onClick={() => onSelectMode('review')}
-          className={`flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer shrink-0 ${
-            currentMode === 'review'
-              ? 'bg-purple-600 text-white shadow-md shadow-purple-500/20'
-              : 'bg-slate-100 hover:bg-slate-200/80 text-slate-700'
-          }`}
-        >
-          <Search className="w-4 h-4" />
-          <span>Toàn Bộ 776 Câu Tra Cứu</span>
         </button>
       </div>
 
