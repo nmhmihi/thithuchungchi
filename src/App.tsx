@@ -28,7 +28,7 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'unanswered' | 'answered' | 'wrong' | 'correct'>('all');
   const [instantFeedback, setInstantFeedback] = useState(false);
-  const [revealAllAnswers, setRevealAllAnswers] = useState(true);
+  const [revealAllAnswers, setRevealAllAnswers] = useState(false);
 
   // Exam Progress State
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -99,7 +99,7 @@ export default function App() {
       setExamQuestions(sortQuestionsByWorkItem(ALL_QUESTIONS));
       setIsTimerRunning(false);
       setInstantFeedback(true);
-      setRevealAllAnswers(true);
+      setRevealAllAnswers(false);
       setSelectedType('all');
     }
   };
@@ -257,9 +257,9 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-900 flex flex-col font-sans">
+    <div className="min-h-screen bg-slate-100 text-slate-900 flex flex-col font-sans w-full max-w-full overflow-x-hidden">
       {/* Main App Container */}
-      <div className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-5">
+      <div className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-4 sm:space-y-5 overflow-hidden">
         {/* Mode Selector */}
         <ModeSelector
           currentMode={mode}
@@ -288,29 +288,29 @@ export default function App() {
 
         {/* Post-Submission Result Review Summary Box */}
         {isSubmitted && (
-          <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-3xl p-5 sm:p-6 shadow-xl border border-slate-700">
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <div className="flex items-center gap-4">
+          <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-3xl p-4 sm:p-6 shadow-xl border border-slate-700 w-full max-w-full overflow-hidden">
+            <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4">
+              <div className="flex items-center gap-3 sm:gap-4 min-w-0">
                 <div
-                  className={`w-14 h-14 rounded-2xl flex items-center justify-center font-bold text-2xl shrink-0 ${
+                  className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center font-bold text-2xl shrink-0 ${
                     parseFloat(examStats.score) >= 60
                       ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
                       : 'bg-rose-500/20 text-rose-400 border border-rose-500/30'
                   }`}
                 >
                   {parseFloat(examStats.score) >= 60 ? (
-                    <Award className="w-8 h-8" />
+                    <Award className="w-7 h-7 sm:w-8 sm:h-8" />
                   ) : (
-                    <AlertTriangle className="w-8 h-8" />
+                    <AlertTriangle className="w-7 h-7 sm:w-8 sm:h-8" />
                   )}
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="flex items-center gap-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                       Kết Quả Bài Thi
                     </span>
                     <span
-                      className={`px-2.5 py-0.5 rounded-full text-xs font-bold ${
+                      className={`px-2.5 py-0.5 rounded-full text-xs font-bold shrink-0 ${
                         parseFloat(examStats.score) >= 60
                           ? 'bg-emerald-500 text-slate-950'
                           : 'bg-rose-500 text-white'
@@ -319,9 +319,9 @@ export default function App() {
                       {parseFloat(examStats.score) >= 60 ? 'ĐẠT (合格)' : 'CHƯA ĐẠT (不合格)'}
                     </span>
                   </div>
-                  <h3 className="text-2xl font-black text-white mt-0.5">
+                  <h3 className="text-xl sm:text-2xl font-black text-white mt-0.5 truncate">
                     {examStats.score} <span className="text-sm font-normal text-slate-400">/ 100 Điểm</span>
-                    <span className="text-base font-semibold text-slate-300 ml-3">
+                    <span className="text-sm sm:text-base font-semibold text-slate-300 ml-2 sm:ml-3">
                       ({examStats.correct}/{examStats.total} câu đúng)
                     </span>
                   </h3>
@@ -329,10 +329,10 @@ export default function App() {
               </div>
 
               {/* Quick Filter Buttons for Wrong & Correct */}
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
                 <button
                   onClick={() => setStatusFilter('wrong')}
-                  className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer ${
+                  className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shrink-0 ${
                     statusFilter === 'wrong'
                       ? 'bg-rose-500 text-white ring-2 ring-rose-400'
                       : 'bg-slate-800 hover:bg-slate-700 text-rose-300 border border-rose-900/50'
@@ -344,7 +344,7 @@ export default function App() {
 
                 <button
                   onClick={() => setStatusFilter('correct')}
-                  className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer ${
+                  className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shrink-0 ${
                     statusFilter === 'correct'
                       ? 'bg-emerald-500 text-slate-950 ring-2 ring-emerald-400 font-black'
                       : 'bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-900/50'
@@ -356,7 +356,7 @@ export default function App() {
 
                 <button
                   onClick={() => setStatusFilter('all')}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${
+                  className={`px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl text-xs font-semibold transition cursor-pointer shrink-0 ${
                     statusFilter === 'all'
                       ? 'bg-blue-600 text-white'
                       : 'bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700'
@@ -367,10 +367,10 @@ export default function App() {
 
                 <button
                   onClick={handleResetExam}
-                  className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-md shadow-blue-500/20"
+                  className="px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-md shadow-blue-500/20 shrink-0"
                 >
                   <Shuffle className="w-3.5 h-3.5" />
-                  <span>Làm Đề Mới (Đổi Thứ Tự Ngẫu Nhiên)</span>
+                  <span>Làm Đề Mới</span>
                 </button>
               </div>
             </div>
@@ -378,9 +378,9 @@ export default function App() {
         )}
 
         {/* Question List */}
-        <div className="space-y-4">
+        <div className="space-y-4 w-full max-w-full">
           {filteredQuestions.length === 0 ? (
-            <div className="bg-white rounded-3xl p-12 text-center border border-slate-200 shadow-xs">
+            <div className="bg-white rounded-3xl p-8 sm:p-12 text-center border border-slate-200 shadow-xs w-full max-w-full">
               <div className="w-16 h-16 rounded-2xl bg-slate-100 mx-auto flex items-center justify-center text-slate-400 mb-3">
                 <Layers className="w-8 h-8" />
               </div>
@@ -403,7 +403,7 @@ export default function App() {
                     {/* Work Item Header (in Review Mode) */}
                     {mode === 'review' && isFirstOfSection && (
                       <div
-                        className={`rounded-2xl p-4 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 ${
+                        className={`rounded-2xl p-3.5 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 w-full max-w-full overflow-hidden break-words ${
                           q.sectionId === 'sec1'
                             ? 'bg-blue-50/90 border-blue-200 text-blue-950 mt-6 first:mt-0'
                             : q.sectionId === 'sec2'
@@ -413,9 +413,9 @@ export default function App() {
                             : 'bg-rose-50/90 border-rose-200 text-rose-950 mt-6'
                         }`}
                       >
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
                           <div
-                            className={`px-3 py-1.5 rounded-xl font-black text-xs sm:text-sm text-white shadow-xs ${
+                            className={`px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl font-black text-xs sm:text-sm text-white shadow-xs shrink-0 ${
                               q.sectionId === 'sec1'
                                 ? 'bg-blue-600'
                                 : q.sectionId === 'sec2'
@@ -427,11 +427,11 @@ export default function App() {
                           >
                             工作項目 {q.sectionId === 'sec1' ? '01' : q.sectionId === 'sec2' ? '02' : q.sectionId === 'sec3' ? '03' : '04'}
                           </div>
-                          <div>
-                            <h3 className="text-base sm:text-lg font-black tracking-tight text-slate-900">
+                          <div className="min-w-0 flex-1">
+                            <h3 className="text-sm sm:text-lg font-black tracking-tight text-slate-900 break-words">
                               {q.sectionName}
                             </h3>
-                            <p className="text-xs text-slate-600 mt-0.5">
+                            <p className="text-[11px] sm:text-xs text-slate-600 mt-0.5 break-words">
                               {q.sectionId === 'sec1' && 'Bao gồm phần cứng máy tính, CPU, bộ nhớ, cấu trúc dữ liệu, thuật toán sắp xếp, mạng OSI & TCP/IP.'}
                               {q.sectionId === 'sec2' && 'Bao gồm Microsoft Word, Excel (hàm, công thức, lọc dữ liệu), PowerPoint, Access, Photoshop.'}
                               {q.sectionId === 'sec3' && 'Bao gồm hệ điều hành Windows, Windows Server (AD, DNS, DHCP), Linux/Unix (lệnh, quyền tập tin, mạng).'}
@@ -439,8 +439,8 @@ export default function App() {
                             </p>
                           </div>
                         </div>
-                        <div className="text-xs font-bold px-3 py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs text-slate-700">
-                          {filteredQuestions.filter((item) => item.sectionId === q.sectionId).length} câu hỏi
+                        <div className="text-xs font-bold px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs text-slate-700 shrink-0">
+                          {filteredQuestions.filter((item) => item.sectionId === q.sectionId).length} câu
                         </div>
                       </div>
                     )}
@@ -448,22 +448,22 @@ export default function App() {
                     {/* Section Header in Exam Mode */}
                     {mode === 'exam' && isFirstOfType && (
                       <div
-                        className={`rounded-2xl p-4 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 ${
+                        className={`rounded-2xl p-3.5 sm:p-5 shadow-xs border flex flex-wrap items-center justify-between gap-3 w-full max-w-full overflow-hidden break-words ${
                           q.type === 'single'
                             ? 'bg-blue-50/80 border-blue-200 text-blue-950'
                             : 'bg-amber-50/80 border-amber-200 text-amber-950 mt-6'
                         }`}
                       >
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
                           <div
-                            className={`w-10 h-10 rounded-xl flex items-center justify-center font-black text-sm shrink-0 shadow-xs ${
+                            className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center font-black text-xs sm:text-sm shrink-0 shadow-xs ${
                               q.type === 'single' ? 'bg-blue-600 text-white' : 'bg-amber-600 text-white'
                             }`}
                           >
                             {q.type === 'single' ? 'PHẦN 1' : 'PHẦN 2'}
                           </div>
-                          <div>
-                            <div className="flex items-center gap-2">
+                          <div className="min-w-0 flex-1">
+                            <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
                               <span
                                 className={`text-[11px] font-bold uppercase tracking-wider ${
                                   q.type === 'single' ? 'text-blue-700' : 'text-amber-800'
@@ -481,56 +481,56 @@ export default function App() {
                                 {q.type === 'single' ? 'CHỌN 1 ĐÁP ÁN' : 'CHỌN NHIỀU ĐÁP ÁN (2-4)'}
                               </span>
                             </div>
-                            <h4 className="text-base font-black tracking-tight text-slate-900 mt-0.5">
+                            <h4 className="text-sm sm:text-base font-black tracking-tight text-slate-900 mt-0.5 break-words">
                               {q.type === 'single'
                                 ? 'CÂU HỎI ĐƠN CHỌN (單選題)'
                                 : 'CÂU HỎI PHỨC CHỌN (複選題)'}
                             </h4>
-                            <p className="text-xs text-slate-600">
+                            <p className="text-[11px] sm:text-xs text-slate-600 break-words">
                               {q.type === 'single'
                                 ? 'Mỗi câu có 4 phương án A/B/C/D, chỉ có DUY NHẤT 1 đáp án đúng.'
                                 : 'Mỗi câu có từ 2 đến 4 đáp án đúng. Cần chọn đầy đủ tất cả phương án đúng để có điểm.'}
                             </p>
                           </div>
                         </div>
-                        <div className="text-xs font-bold px-3 py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs text-slate-700">
-                          {filteredQuestions.filter((item) => item.type === q.type).length} câu hỏi
+                        <div className="text-xs font-bold px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs text-slate-700 shrink-0">
+                          {filteredQuestions.filter((item) => item.type === q.type).length} câu
                         </div>
                       </div>
                     )}
 
                     {/* Single / Multi divider in Review Mode */}
                     {mode === 'review' && isFirstOfType && (
-                      <div className="pt-2 pb-1">
+                      <div className="pt-2 pb-1 w-full max-w-full overflow-hidden">
                         {q.type === 'single' ? (
                           <div className="flex items-center gap-2">
-                            <span className="px-3 py-1 rounded-lg text-xs font-black uppercase tracking-wider bg-blue-100 text-blue-900 border border-blue-200 flex items-center gap-1.5 shadow-2xs">
+                            <span className="px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-black uppercase tracking-wider bg-blue-100 text-blue-900 border border-blue-200 flex items-center gap-1.5 shadow-2xs shrink-0">
                               <span className="w-2 h-2 rounded-full bg-blue-600"></span>
-                              單選題 · CÂU HỎI CHỌN 1 ĐÁP ÁN (ĐƠN CHỌN)
+                              單選題 · CÂU HỎI CHỌN 1 ĐÁP ÁN
                             </span>
                             <div className="h-px bg-slate-200 flex-1"></div>
                           </div>
                         ) : (
-                          <div className="bg-amber-50/90 border-2 border-amber-300 rounded-2xl p-4 sm:p-4.5 shadow-xs flex flex-wrap items-center justify-between gap-3 text-amber-950">
-                            <div className="flex items-center gap-3">
-                              <div className="w-9 h-9 rounded-xl bg-amber-500 text-white font-black text-xs flex items-center justify-center shadow-xs shrink-0">
+                          <div className="bg-amber-50/90 border-2 border-amber-300 rounded-2xl p-3.5 sm:p-4.5 shadow-xs flex flex-wrap items-center justify-between gap-2.5 text-amber-950 w-full max-w-full break-words">
+                            <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
+                              <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-amber-500 text-white font-black text-xs flex items-center justify-center shadow-xs shrink-0">
                                 複選
                               </div>
-                              <div>
-                                <div className="flex items-center gap-2">
+                              <div className="min-w-0 flex-1">
+                                <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
                                   <span className="text-xs font-black uppercase tracking-wider text-amber-900">
-                                    複選題 · CÂU HỎI CHỌN NHIỀU ĐÁP ÁN (PHỨC CHỌN)
+                                    複選題 · CÂU HỎI CHỌN NHIỀU ĐÁP ÁN
                                   </span>
-                                  <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-200/90 text-amber-950 border border-amber-300">
+                                  <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-200/90 text-amber-950 border border-amber-300 shrink-0">
                                     2 - 4 ĐÁP ÁN ĐÚNG
                                   </span>
                                 </div>
-                                <p className="text-xs text-amber-800/90 mt-0.5 font-medium">
+                                <p className="text-[11px] sm:text-xs text-amber-800/90 mt-0.5 font-medium break-words">
                                   ⚠️ Thí sinh phải chọn đúng toàn bộ các phương án chính xác mới được tính điểm.
                                 </p>
                               </div>
                             </div>
-                            <span className="text-xs font-bold px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-amber-900">
+                            <span className="text-xs font-bold px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-amber-900 shrink-0">
                               Phần Phức chọn
                             </span>
                           </div>
@@ -555,19 +555,19 @@ export default function App() {
 
             {/* Bottom Submit Banner */}
             {filteredQuestions.length > 0 && !isSubmitted && (
-              <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-4">
+              <div className="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-xs flex flex-wrap items-center justify-between gap-3 sm:gap-4 w-full max-w-full">
                 <div>
-                  <h4 className="font-bold text-slate-900 text-base">Hoàn thành bài làm của bạn</h4>
+                  <h4 className="font-bold text-slate-900 text-sm sm:text-base">Hoàn thành bài làm của bạn</h4>
                   <p className="text-xs text-slate-500">
                     Đã hoàn thành {answeredCount}/{examQuestions.length} câu hỏi. Hãy kiểm tra kỹ trước khi nộp bài.
                   </p>
                 </div>
                 <button
                   onClick={() => handleSubmitExam(false)}
-                  className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-md shadow-emerald-600/20 transition active:scale-95 flex items-center gap-2 cursor-pointer"
+                  className="px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-md shadow-emerald-600/20 transition active:scale-95 flex items-center gap-2 cursor-pointer whitespace-nowrap"
                 >
                   <CheckCircle2 className="w-4 h-4" />
-                  <span>Nộp Bài & Chấm Điểm (交卷)</span>
+                  <span>Nộp Bài & Chấm Điểm</span>
                 </button>
               </div>
             )}

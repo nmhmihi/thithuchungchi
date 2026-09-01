@@ -28,9 +28,9 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   onToggleRevealAllAnswers,
 }) => {
   return (
-    <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+    <div className="bg-white rounded-2xl p-3.5 sm:p-4 shadow-sm border border-slate-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 w-full max-w-full overflow-hidden">
       {/* Search Input */}
-      <div className="relative flex-1 min-w-[240px]">
+      <div className="relative w-full sm:flex-1 min-w-0">
         <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         <input
           type="text"
@@ -50,7 +50,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
       </div>
 
       {/* Action controls */}
-      <div className="flex items-center flex-wrap gap-2 text-sm">
+      <div className="flex items-center flex-wrap gap-2 text-sm w-full sm:w-auto justify-between sm:justify-end">
         {/* Review Mode: Reveal All Answers Toggle */}
         {mode === 'review' && onToggleRevealAllAnswers && (
           <button
@@ -67,7 +67,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             ) : (
               <EyeOff className="w-3.5 h-3.5 text-slate-400" />
             )}
-            <span>Hiển thị đáp án: {revealAllAnswers ? 'BẬT' : 'TẮT'}</span>
+            <span>Đáp án: {revealAllAnswers ? 'BẬT' : 'TẮT'}</span>
           </button>
         )}
 
@@ -93,13 +93,13 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             title="Hiển thị ngay đáp án đúng và giải thích khi bạn chọn phương án"
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Hiện đáp án tức thì: {instantFeedback ? 'BẬT' : 'TẮT'}</span>
+            <span>Hiện tức thì: {instantFeedback ? 'BẬT' : 'TẮT'}</span>
           </button>
         )}
 
         {/* Total badge */}
-        <span className="text-xs text-slate-500 font-medium ml-1">
-          Hiển thị: <strong className="text-slate-800">{totalFiltered}</strong> câu
+        <span className="text-xs text-slate-500 font-medium ml-auto sm:ml-1 whitespace-nowrap">
+          <strong className="text-slate-800">{totalFiltered}</strong> câu
         </span>
       </div>
     </div>
